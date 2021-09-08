@@ -1,1 +1,7 @@
-Welcome to the math-proofs wiki!
+Hello!
+
+This is a repository for the project "Environment for structured mathematical proofs"
+
+Useful links:
+
+* [Requirements](https://github.com/hanshs/math-proofs/wiki/Requirements)
