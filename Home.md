@@ -1,5 +1,3 @@
-Hello!
-
 This is a repository for the project "Environment for structured mathematical proofs"
 
 ## 1st iteration
