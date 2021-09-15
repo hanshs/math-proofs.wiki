@@ -1,6 +1,6 @@
 ## Project vision
 
-Project vision and functional requirements. You have understood:
+As per the tasks of first iteration, here are the answers to questions regarding project vision:
 
 * _Why the system will be built? What problem it will solve or what opportunity is it meant to exploit?_ - The system to be built is a web application for writing hierarchical mathematical proofs. Mathematical proofs are often difficult to write and follow, since they consist of many steps that are often depending on each other. If one step is contains a bug, it is difficult to make sure that it is corrected in all of its occurrences. Thus our client, who is a professor, has a wish for a system, that would allow to write human-readable hierarchical mathematical proofs online, where different steps could easily be linked to each other and the dependencies easily seen. In such an app it would be easy to point out a mistake and also much easier to fix that mistake (potentially for a student). If this idea will work out, our client would be happy to use it in teaching.
 * _Who is going to use the system?_ - As mentioned above, our client would be the primary user of this application. The main aim is to make it functional enough to use in teaching, so that our client's students could write their proofs using our system and so that he can easily follow and correct them. If the application works well, it might be used by other teaching staff in Tartu University and later, why not in other universities.
@@ -10,7 +10,12 @@ Project vision and functional requirements. You have understood:
 
 ### Roles in project
 
-You have understood each team member roles and assigned responsibilities.
+We have assigned initial roles to our team members, although we are very open to helping each other out and trying different tasks, so in our minds these roles are not very strictly fixed.
+
+* **Hans** - team lead, analyst
+* **Helen** - developer, technical writer
+* **Norman** - developer, requirements engineer
+* **Sander** - developer, tester
 
 ### Communication means
 
