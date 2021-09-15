@@ -14,7 +14,7 @@ You have understood each team member roles and assigned responsibilities.
 
 ### Communication means
 
-You have agreed both among yourselves and with the customer how and when and via which channels you are going to communicate.
+We use Slack as our team's primary communication channel. In addition to the weekly mentoring session, we meet at least once per week either in Delta or online with the whole team. We contact our client by email and also arrange meetings to meet in person.
 
 ### Work process
 
