@@ -19,7 +19,7 @@ We have assigned initial roles to our team members, although we are very open to
 
 ### Communication means
 
-We use Slack as our team's primary communication channel. In addition to the weekly mentoring session, we meet at least once per week either in Delta or online with the whole team. We contact our client by email and also arrange meetings to meet in person.
+We use Slack as our team's primary communication channel. In addition to the weekly mentoring session, we meet at least once per week either in Delta or online with the whole team. We contact our client by email and also arrange meetings to meet in person - ideally weekly.
 
 ### Work process
 
