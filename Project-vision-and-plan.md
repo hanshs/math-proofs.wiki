@@ -23,13 +23,12 @@ We use Slack as our team's primary communication channel. In addition to the wee
 
 ### Work process
 
-You have understood how you are going to work together and have explained this to your mentor. At least the following has to be clear:
-* How and using what materials the customer is going to understand what you are going to build
-* How do you determine that the customer is accepting your solution proposal
-* How you are internally going to build the accepted solution (who assigns the tasks, who is going to implement it, will the tests be written, will code be reviewed, who is going to verify, who is doing the validation, etc.)
-* When do you consider something ready to be delivered to the customer for review
-* How do you gather feedback from the customer and/or end users.
-* What is the definition of DONE on a task
+* _How and using what materials the customer is going to understand what you are going to build?_ - We will present our client with a demo of our current progress during each meeting and after each major change / functionality implementation.
+* _How do you determine that the customer is accepting your solution proposal?_ - Since per our last point, we will be showing our current progress to our client pretty often, he will have plenty of opportunities to provide feedback and propose changes.
+* _How you are internally going to build the accepted solution (who assigns the tasks, who is going to implement it, will the tests be written, will code be reviewed, who is going to verify, who is doing the validation, etc.)?_ - The tasks will mostly be assigned by project lead, although any team member is welcome to assign tasks to self when found appropriate. The assignee will take responsibility of a given task, although multiple people can work on single task possibly. Tester will be writing tests. Fellow developers will review the code after the issue is deemed to be done. Verification shall be done by the tester, while the validation shall be done by the client.
+* _When do you consider something ready to be delivered to the customer for review?_ - The current state of the project will be reviewed by the client during every meeting. In addition, if a major change has taken place in the project, the team will request the client to review the product, even if no meetup has been agreed, in order to ensure that all major changes are validated.
+* _How do you gather feedback from the customer and/or end users?_ - Since initially the main user of this product will be just our client, he will be giving most of the feedback. This will be done via email and in person during our meetings.
+* _What is the definition of DONE on a task?_ - A given task will be deemed done when the assignee has completed the task and the tester has checked it and verified, that the task meets the requirements.
 
 ### Scope
 
