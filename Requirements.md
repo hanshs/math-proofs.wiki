@@ -1,14 +1,20 @@
 ## Functional requirements
 
-* FR1: As a student, I want to be able to add new proofs, so that I can practice writing proofs correctly.
-* FR2: As a student, I want to be able to add a new section to a proof, so that I can write well structured proofs.
-* FR3: As a student, I want to be able to edit an existing section of a proof, so that I can correct any possible mistakes.
-* FR4: As a student, I want to be able to delete a section from a proof, so that I can remove the unnecessary parts of a proof.
-* FR5: As a student, I want to be able to link together two sections in a proof, so that I can easily find the dependencies within the proof.
-* FR6: As a student, I want to be able to add a link between two proofs, so that I can easily find the dependencies between different proofs.
-* FR7: As a student, I want to be able to search existing proofs, so that I can find the needed information quickly.
-* FR8: As a teacher, I want to be able to add a comment to a section of a proof, so that I can point out the parts that need further attention from the student.
-* FR9: As a student, I want to be able to resolve a comment, so that I can show that a correction has been made.
+There will be a single user role in the system: 'user'.
+
+* 1: Users should be able to open existing proofs.
+* 2: Users should be able to add new proofs.
+* 3: Users should be able to add new sections to a proof.
+* 4: Users should be able to edit existing sections of a proof.
+* 5: Users should be able to delete sections from a proof.
+* 6: Users should be able to link together two sections in a proof.
+     * The sections can refer to either main or subsections.
+* 7: Users should be able to link together a section of one proof and a (section of a) different proof.
+* 8: Users should be able to add comments to a section of a proof.
+* 9: Users should be able to resolve comments.
+* 10: Users should be able to save the current view of the proof.
+* 11: Users should be able to search existing proofs.
+
 
 
 ## Non-functional requirements
