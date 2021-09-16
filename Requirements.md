@@ -13,5 +13,5 @@
 
 ## Non-functional requirements
 
-* NFR1: ...
+* NFR1: The data format of a proof should be extensible, so that new keys could be added
 * NFR2: ...
