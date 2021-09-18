@@ -22,6 +22,16 @@
 
 [#12](https://github.com/hanshs/math-proofs/issues/12) - 10h
 
+[#13](https://github.com/hanshs/math-proofs/issues/13) - 5h
+
+[#14](https://github.com/hanshs/math-proofs/issues/14) - 2h
+
+[#15](https://github.com/hanshs/math-proofs/issues/15) - 3h
+
 ## Iteration 3
+
+[#16](https://github.com/hanshs/math-proofs/issues/16) - 2h
+
+[#17](https://github.com/hanshs/math-proofs/issues/17) - 15h
 
 ## Iteration 4
