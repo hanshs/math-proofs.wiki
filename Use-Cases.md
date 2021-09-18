@@ -21,6 +21,8 @@ User
 
 * ... 
 
+[Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-1)
+
 # Use Case 2: Add a new proof
 
 **Preconditions**
@@ -51,3 +53,5 @@ User
 
 * If the user right-clicks on the theorem section instead of a proof section, no options will be available.
 * If the user clicks on 'Cancel' instead of 'Save', the proof will not be saved, the current tab is closed, and the user is redirected to the main page.
+
+[Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-2)
