@@ -2,7 +2,7 @@
 
 **Preconditions**
 
-The user is on the main page.
+The user is on the main page. At least one proof has been added before.
 
 **Primary actor**
 
