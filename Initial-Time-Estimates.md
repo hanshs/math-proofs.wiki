@@ -10,6 +10,18 @@
 
 [#6](https://github.com/hanshs/math-proofs/issues/6) - 4h
 
+[#7](https://github.com/hanshs/math-proofs/issues/7) - 1h
+
+[#8](https://github.com/hanshs/math-proofs/issues/8) - 5h
+
+[#9](https://github.com/hanshs/math-proofs/issues/9) - 10h
+
+[#10](https://github.com/hanshs/math-proofs/issues/10) - 15h
+
+[#11](https://github.com/hanshs/math-proofs/issues/11) - 10h
+
+[#12](https://github.com/hanshs/math-proofs/issues/12) - 10h
+
 ## Iteration 3
 
 ## Iteration 4
