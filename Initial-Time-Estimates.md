@@ -34,4 +34,14 @@
 
 [#17](https://github.com/hanshs/math-proofs/issues/17) - 15h
 
+[#18](https://github.com/hanshs/math-proofs/issues/18) - 10h
+
+[#19](https://github.com/hanshs/math-proofs/issues/19) - 6h
+
+[#20](https://github.com/hanshs/math-proofs/issues/20) - 15h
+
+[#21](https://github.com/hanshs/math-proofs/issues/21) - 3h
+
 ## Iteration 4
+
+[#22](https://github.com/hanshs/math-proofs/issues/22) - 10h
