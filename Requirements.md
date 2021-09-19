@@ -25,5 +25,5 @@ There will be a single user role in the system: 'user'.
 * NFR3: Application should have 0 CSS mistakes according to [CSS Validator](https://jigsaw.w3.org/css-validator/validator.html.en).
 * NFR4: JavaScript should be parsed, compiled and executed within 1 second. 
 * NFR5: Edits and comments to proofs should be realised within 2 seconds after Executing.
-* NFR6: ..
+* NFR6: At most 1 user out of 10 will encounter difficulties when using the application for the first time.
 * NFR7: ..
