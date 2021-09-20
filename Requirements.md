@@ -37,7 +37,7 @@ There will be a single user role in the system: 'user'.
 * NFR-1: Application should be opened and interactive in 2 seconds 95% of the time.
 * NFR-2: LaTeX should be rendered in 1 second at most per proof.
 * NFR-3: Application should have 0 CSS mistakes according to [CSS Validator](https://jigsaw.w3.org/css-validator/validator.html.en).
-* NFR-4: JavaScript should be parsed, compiled and executed within 1 second. 
+* NFR-4: JavaScript should be parsed, compiled and executed within 1 second according to [Lighthouse](https://developers.google.com/web/tools/lighthouse). 
 * NFR-5: Edits and comments to proofs should be realised within 2 seconds after Executing.
 * NFR-6: At most 1 user out of 10 will encounter difficulties when adding a new proof for the first time.
-* NFR-7: ..
+* NFR-7: Performance score should be 90 or above according to [Lighthouse](https://developers.google.com/web/tools/lighthouse).
