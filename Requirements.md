@@ -27,7 +27,7 @@ There will be a single user role in the system: 'user'.
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-10)
 * FR-11: Users should be able to save the current view of the proof.
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-11)
-* 12: Users should be able to search existing proofs.
+* FR-12: Users should be able to search existing proofs.
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-12)
 
 
