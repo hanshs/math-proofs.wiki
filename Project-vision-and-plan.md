@@ -32,8 +32,4 @@ We use Slack as our team's primary communication channel. In addition to the wee
 
 ### Scope
 
-_You have created the list of all tasks you currently foresee need to be delivered in order to complete the project. Tasks are planned into iterations or given priorities, have assignees, and they contain initial estimation about the amount of work involved. The descriptions of the tasks in the project plan is understandable._
-* The tasks deliverables of the second iteration (at least) must be detailed in the project plan. Later iterations might not be clear enough to have their tasks broken down according to your current knowledge about requirements.
-* The tasks in the second iteration are defined at the proper level of granularity (90% of tasks take less than 16 hours, no task is larger than 40 hours)
-
-[Initial Time Estimates](https://github.com/hanshs/math-proofs/wiki/Initial-Time-Estimates)
+You can find the [initial time estimates](https://github.com/hanshs/math-proofs/wiki/Initial-Time-Estimates) under a separate wiki-page.
