@@ -5,7 +5,7 @@ Use case ID: name          | UC-1: Open existing proof
 **Trigger:**               | The user wants to open a proof for either reading or editing.
 **Precondition:**          | The user is on the main page. At least one proof has been added before.
 **Postcondition:**         | The user can start reading or editing the opened proof.
-**Main scenario:**         | 1. The user sees a list of proofs on the main page.<br>2. The system enables the user to choose the proof they want to open. 3. The user chooses the proof they want to open.<br>4. The system displays the proof for the user.<br>5. The system enables the user to expand the proof sections.<br>6. The system enables the user to close the proof.
+**Main scenario:**         | 1. The user sees a list of proofs on the main page.<br>2. The system enables the user to choose the proof they want to open.<br>3. The user chooses the proof they want to open.<br>4. The system displays the proof for the user.<br>5. The system enables the user to expand the proof sections.<br>6. The system enables the user to close the proof.
 **Alternative scenarios:** | If the user is logged in to the system when opening a proof, the system also enables the user to start editing the proof.
 **Priority:**              | Must
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-1) |
