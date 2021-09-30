@@ -1,3 +1,4 @@
+## Use Case 1
 Use case ID: name          | UC-1: Open existing proof
 :--- | :---
 **Primary actor:**         | User
@@ -11,6 +12,7 @@ Use case ID: name          | UC-1: Open existing proof
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-1) |
 <br>
 
+## Use Case 2
 Use case ID: name          | UC-2: Add a new proof
 :--- | :---
 **Primary actor:**         | Poweruser
@@ -24,6 +26,7 @@ Use case ID: name          | UC-2: Add a new proof
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-2) |
 <br>
 
+## Use Case 3
 Use case ID: name          | UC-3: Edit an existing proof
 :--- | :---
 **Primary actor:**         | Poweruser
