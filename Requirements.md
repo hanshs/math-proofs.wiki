@@ -5,14 +5,15 @@ There will be two user roles in the system: poweruser and user. The poweruser in
 ### Proof Management
 
 * FR-1: As a user I want to open existing proofs so that I can read them.
-[UC-1](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-1-open-an-existing-proof),
+[UC-1](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-1),
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-1)
 * FR-2: As a user I want to search existing proofs so that I can find the needed proof quickly.
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-2)
 * FR-3: As a poweruser I want to add new proofs so that I can learn writing proofs.
-[UC-2](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-2-add-a-new-proof),
+[UC-2](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-2),
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-3)
 * FR-4: As a poweruser I want to edit existing proofs so that I can correct mistakes.
+[UC-3](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-3),
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-4)
 * FR-5: As a poweruser I want to write proofs using [LateX](https://www.latex-project.org/about/) so that the proofs will have a professional look.
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-5)
