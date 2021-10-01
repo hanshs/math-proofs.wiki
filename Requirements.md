@@ -22,6 +22,7 @@ There will be two user roles in the system: poweruser and user. The poweruser in
 ### Proof Section Management
 
 * FR-6: As a poweruser I want to add new sections to proofs so that I can create well-structured proofs.
+[UC-5](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-5),
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-6)
 * FR-7: As a poweruser I want to delete sections from a proof so that I can remove unnecessary parts from it.
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-7)
