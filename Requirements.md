@@ -16,6 +16,7 @@ There will be two user roles in the system: poweruser and user. The poweruser in
 [UC-3](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-3),
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-4)
 * FR-5: As a poweruser I want to write proofs using [LateX](https://www.latex-project.org/about/) so that the proofs will have a professional look.
+[UC-4](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-4),
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-5)
 
 ### Proof Section Management
