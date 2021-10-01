@@ -39,3 +39,31 @@ Use case ID: name          | UC-3: Edit an existing proof
 **Priority:**              | Must
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-3) |
 <br>
+
+## Use Case 4
+Use case ID: name          | UC-4: Write proofs in LaTeX
+:--- | :---
+**Primary actor:**         | Poweruser
+**Description:**           | When editing or creating proofs the poweruser uses LaTeX syntax.
+**Trigger:**               | The proofs need to have a professional look and LaTeX is common for writing mathematical texts.
+**Precondition:**          | The poweruser is either creating a new proof or editing an existing one.
+**Postcondition:**         | The system displays the proof text as the compiled version of the written LaTeX code. 
+**Main scenario:**         | 1. The poweruser has started either editing an existing proof as described in [UC-3](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-3) (steps 1 - 3) or adding a new proof as described in [UC-2](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-2) (steps 1 - 4). <br>2. The poweruser types in the text to the needed section using LaTeX syntax<br>3. The system enables the poweruser to see the compiled version of the text before saving it.<br>4. The poweruser checks the compiled version of the text.<br>5. The system enables the user to continue writing the text in LaTeX syntax.<br>6. The system enables the user to save or discard the changes as described in [UC-2](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-2) (steps 9 - 11).
+**Alternative scenarios:** | None
+**Priority:**              | Must
+[**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-4) |
+<br>
+
+## Use Case 5
+Use case ID: name          | UC-5: Add new section to proof
+:--- | :---
+**Primary actor:**         | Poweruser
+**Description:**           | The poweruser adds a new section to a proof.
+**Trigger:**               | The poweruser wants to add a new section in order to write well structured proofs.
+**Precondition:**          | The poweruser is editing a proof.
+**Postcondition:**         | The system has added a new section to the proof and the poweruser can start editing it. 
+**Main scenario:**         | 1. The poweruser has started either editing an existing proof as described in [UC-3](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-3) (steps 1 - 3) or adding a new proof as described in [UC-2](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-2) (steps 1 - 4). <br>2. The system enables the poweruser to add a new section/subsection to a selected section of the proof.<br>3. The user chooses to add a new section.<br>4. The system adds a new section to the proof on the same level as the selected section.<br>5. The user starts editing the newly added section.
+**Alternative scenarios:** | If the user chooses to add a new subsection to the selected section then the system adds a new section one level below the selected section.
+**Priority:**              | Must
+[**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-5) |
+<br>
