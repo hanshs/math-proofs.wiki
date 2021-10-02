@@ -62,8 +62,50 @@ Use case ID: name          | UC-5: Add new section to proof
 **Trigger:**               | The poweruser wants to add a new section in order to write well structured proofs.
 **Precondition:**          | The poweruser is editing a proof.
 **Postcondition:**         | The system has added a new section to the proof and the poweruser can start editing it. 
-**Main scenario:**         | 1. The poweruser has started either editing an existing proof as described in [UC-3](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-3) (steps 1 - 3) or adding a new proof as described in [UC-2](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-2) (steps 1 - 4). <br>2. The system enables the poweruser to add a new section/subsection to a selected section of the proof.<br>3. The user chooses to add a new section.<br>4. The system adds a new section to the proof on the same level as the selected section.<br>5. The user starts editing the newly added section.
+**Main scenario:**         | 1. The poweruser has started editing a proof. <br>2. The system enables the poweruser to add a new section/subsection to a selected section of the proof.<br>3. The user chooses to add a new section.<br>4. The system adds a new section to the proof on the same level as the selected section.<br>5. The user starts editing the newly added section.
 **Alternative scenarios:** | If the user chooses to add a new subsection to the selected section then the system adds a new section one level below the selected section.
 **Priority:**              | Must
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-5) |
+<br>
+
+## Use Case 6
+Use case ID: name          | UC-6: Delete section from proof
+:--- | :---
+**Primary actor:**         | Poweruser
+**Description:**           | The poweruser deletes a section from a proof.
+**Trigger:**               | The poweruser wants to delete an unnecessary section.
+**Precondition:**          | The poweruser is editing a proof.
+**Postcondition:**         | The system has deleted the section from the proof. 
+**Main scenario:**         | 1. The poweruser has started editing a proof. <br>2. The system enables the poweruser to remove a section from the proof.<br>3. The user chooses to remove a section.<br>4. The system removes the section from the proof and the user can no longer see it on the proof.<br>5. The system enables the poweruser to readd the deleted section.
+**Alternative scenarios:** | If the poweruser chooses to readd the deleted section the section will be added back to the same place in the proof that it was removed from.
+**Priority:**              | Must
+[**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-6) |
+<br>
+
+## Use Case 7
+Use case ID: name          | UC-7: Link together two sections in a proof
+:--- | :---
+**Primary actor:**         | Poweruser
+**Description:**           | The poweruser links together two sections in a proof.
+**Trigger:**               | The poweruser wants to link together sections in a proof in order to bring out the dependencies in the proof.
+**Precondition:**          | The poweruser is editing a proof and at least two sections have already been added.
+**Postcondition:**         | The system has linked together the selected sections of the proof. 
+**Main scenario:**         | 1. The poweruser has started editing a proof.<br>2. The system enables the poweruser select a section for linking.<br>3. The poweruser selects the first section for linking.<br>4. The system enables the poweruser to select the second section for linking.<br>5. The poweruser selects the second section.<br>6. The system enables the user to confirm or discard the linking of the selected sections.<br>7. The poweruser confirms the linking.<br>8. The system links together the sections.
+**Alternative scenarios:** | If the poweruser chooses to discard the linking of the sections, the system will not link the selected sections together.
+**Priority:**              | Must
+[**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-7) |
+<br>
+
+## Use Case 8
+Use case ID: name          | UC-8: Link together two sections from two different proofs.
+:--- | :---
+**Primary actor:**         | Poweruser
+**Description:**           | The poweruser links together two sections from two different proofs.
+**Trigger:**               | The poweruser wants to link together sections from different proofs in order to bring out the dependencies between proofs.
+**Precondition:**          | There are at least two proofs in the system and the poweruser is editing one of them.
+**Postcondition:**         | The system has linked together the selected sections from the two different proofs. 
+**Main scenario:**         | 1. The poweruser has started editing a proof.<br>2. The system enables the poweruser select a section from the proof being edited for linking.<br>3. The poweruser selects the first section for linking.<br>4. The system enables the poweruser to select select the proof the second section will be from.<br>5. The poweruser selects the proof.<br>6. The system enables the poweruser to select the section from the second proof.<br>7. The poweruser selects the needed section from the second proof.<br>8. The system enables the poweruser to confirm or discard the linking.<br>9. The poweruser chooses to confirm the linking.<br>10. The system links the two selected sections from different proofs together.
+**Alternative scenarios:** | If the poweruser chooses discard the linking of the sections, the system will not link the selected sections together.
+**Priority:**              | Must
+[**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-8) |
 <br>
