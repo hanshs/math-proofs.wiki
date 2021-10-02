@@ -25,11 +25,14 @@ There will be two user roles in the system: poweruser and user. The poweruser in
 [UC-5](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-5),
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-6)
 * FR-7: As a poweruser I want to delete sections from a proof so that I can remove unnecessary parts from it.
+[UC-6](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-6),
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-7)
 * FR-8: As a poweruser I want to link together two sections in a proof so that I can bring out the dependencies within the proof.
      * The sections can refer to either main or subsections.
+[UC-7](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-7),
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-8)
 * FR-9: As a poweruser I want to link together a section of one proof and a (section of a) different proof so that I can bring out the dependencies between different proofs.
+[UC-8](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-8),
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-9)
 
 ### Comment Management
