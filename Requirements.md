@@ -38,8 +38,10 @@ There will be two user roles in the system: poweruser and user. The poweruser in
 ### Comment Management
 
 * FR-10: As a poweruser I want to add comments to a section of a proof so that I can refer to a possible mistake in the proof.
+[UC-9](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-9),
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-10)
 * FR-11: As a poweruser I want to resolve comments so that I can show that the mistakes have been corrected.
+[UC-10](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-10),
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-11)
 * FR-12: As a poweruser I want to save the current view of the proof so that I can continue editing the proof later.
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-12)
