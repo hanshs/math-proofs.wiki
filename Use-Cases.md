@@ -34,7 +34,7 @@ Use case ID: name          | UC-3: Edit an existing proof
 **Trigger:**               | The poweruser needs to make changes to a proof that has been added to the system before.
 **Precondition:**          | The poweruser is logged on to the system and on the main page. At least one proof has been added before.
 **Postcondition:**         | The changes made to the proof have been saved to the database by the system.
-**Main scenario:**         | 1. The poweruser opens an existing proof as described in [UC-1](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-1) (steps 1-5).<br>2. The poweruser chooses to edit the proof.<br>3. The system enables the poweruser to edit all the sections in the proof.<br> 4. The user edits the needed section(s) as described in [link to UC for editing a proof section]()<br>5. The system enables the poweruser to save the changes.<br>6. The system enables the poweruser to discard the changes.<br>7. The user saves the changes.<br>8. The system saves the changes to the database and displays the proof for the poweruser.
+**Main scenario:**         | 1. The poweruser opens an existing proof as described in [UC-1](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-1) (steps 1-5).<br>2. The poweruser chooses to edit the proof.<br>3. The system enables the poweruser to edit all the sections in the proof.<br> 4. The user edits the needed section(s).<br>5. The system enables the poweruser to save the changes.<br>6. The system enables the poweruser to discard the changes.<br>7. The user saves the changes.<br>8. The system saves the changes to the database and displays the proof for the poweruser.
 **Alternative scenarios:** | If the poweruser chooses to discard the changes the system will not save the changes to the database and displays the proof for the poweruser.
 **Priority:**              | Must
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-3) |
@@ -108,4 +108,32 @@ Use case ID: name          | UC-8: Link together two sections from two different
 **Alternative scenarios:** | If the poweruser chooses discard the linking of the sections, the system will not link the selected sections together.
 **Priority:**              | Must
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-8) |
+<br>
+
+## Use Case 9
+Use case ID: name          | UC-9: Comment a section of a proof
+:--- | :---
+**Primary actor:**         | Poweruser
+**Description:**           | The poweruser comments a section of a proof.
+**Trigger:**               | The poweruser wants to comment a section of a proof in order to bring out possible mistakes in the section.
+**Precondition:**          | There is at least one proof in the system and the poweruser is editing it.
+**Postcondition:**         | The system has saved the comment to the database and displays the proof for the poweruser. 
+**Main scenario:**         | 1. The poweruser has started editing a proof.<br>2. The system enables the poweruser to add comments to the sections of the proofs.<br>3. The poweruser adds a comment to the needed section.<br>4. The system enables the poweruser to save or discard the comment.<br>5. The poweruser chooses to save the comment.<br>6. The system will save the comment to the database and displays the proof with the newly added comment.
+**Alternative scenarios:** | If the poweruser chooses to discard the comment, the system will not save the comment to the database and displays the proof without the comment.
+**Priority:**              | Must
+[**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-9) |
+<br>
+
+## Use Case 10
+Use case ID: name          | UC-10: Resolve a comment
+:--- | :---
+**Primary actor:**         | Poweruser
+**Description:**           | The poweruser resolves a comment added to a section of a proof.
+**Trigger:**               | The poweruser has corrected the mistake in the commented section and wants to mark the comment resolved.
+**Precondition:**          | There is at least one proof with a commented section in the system and the poweruser is editing it.
+**Postcondition:**         | The system has saved the resolved comment status to the database and displays the proof for the poweruser. 
+**Main scenario:**         | 1. The poweruser has started editing a proof with a commented section.<br>2. The system enables the poweruser to edit the sections in the proof.<br>3. The poweruser edits the commented section of the proof.<br>4. The system enables the poweruser to mark the comment of that section as resolved.<br>5. The poweruser marks the comment resolved.<br>6. The system enables the poweruser to save or discard the changes.<br>7. The poweruser chooses to save the changes.<br>8. The system saves the contents of the section and the resolved comment state to the database and displays the proof with the resolved comment for the poweruser.
+**Alternative scenarios:** | If the poweruser chooses to discard the changes the system will not save the resolved state of the comment and displays the proof with the unresolved comment.
+**Priority:**              | Must
+[**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-10) |
 <br>
