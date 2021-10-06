@@ -10,6 +10,7 @@ Use case ID: name          | UC-1: Open existing proof
 **Alternative scenarios:** | If the user is logged in to the system when opening a proof, the system also enables the user to start editing the proof.
 **Priority:**              | Must
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-1) |
+**Mockups**                | [Main page](https://user-images.githubusercontent.com/56925759/136181145-e4dbcbab-6758-4552-a8bc-61f5e61dcf54.png),<br>[viewing proof](https://user-images.githubusercontent.com/56925759/136181386-754da957-baf5-4fbc-965e-3d0452e884c9.png)
 <br>
 
 ## Use Case 2
