@@ -1,6 +1,7 @@
 ## Use Case 1
 Use case ID: name          | UC-1: Open existing proof
 :--- | :---
+**Related requirements**   |
 **Primary actor:**         | User
 **Description:**           | The user opens a proof available in the system.
 **Trigger:**               | The user wants to open a proof for either reading or editing.
@@ -16,6 +17,7 @@ Use case ID: name          | UC-1: Open existing proof
 ## Use Case 2
 Use case ID: name          | UC-2: Add a new proof
 :--- | :---
+**Related requirements**   |
 **Primary actor:**         | Poweruser
 **Description:**           | The poweruser creates a new proof and saves it to the system.
 **Trigger:**               | The poweruser wants create a new proof for either learning or teaching purposes.
@@ -30,6 +32,7 @@ Use case ID: name          | UC-2: Add a new proof
 ## Use Case 3
 Use case ID: name          | UC-3: Edit an existing proof
 :--- | :---
+**Related requirements**   |
 **Primary actor:**         | Poweruser
 **Description:**           | The poweruser edits a proof in the system.
 **Trigger:**               | The poweruser needs to make changes to a proof that has been added to the system before.
@@ -44,6 +47,7 @@ Use case ID: name          | UC-3: Edit an existing proof
 ## Use Case 4
 Use case ID: name          | UC-4: Write proofs in LaTeX
 :--- | :---
+**Related requirements**   |
 **Primary actor:**         | Poweruser
 **Description:**           | When editing or creating proofs the poweruser uses LaTeX syntax.
 **Trigger:**               | The proofs need to have a professional look and LaTeX is common for writing mathematical texts.
@@ -58,6 +62,7 @@ Use case ID: name          | UC-4: Write proofs in LaTeX
 ## Use Case 5
 Use case ID: name          | UC-5: Add new section to proof
 :--- | :---
+**Related requirements**   |
 **Primary actor:**         | Poweruser
 **Description:**           | The poweruser adds a new section to a proof.
 **Trigger:**               | The poweruser wants to add a new section in order to write well structured proofs.
@@ -72,6 +77,7 @@ Use case ID: name          | UC-5: Add new section to proof
 ## Use Case 6
 Use case ID: name          | UC-6: Delete section from proof
 :--- | :---
+**Related requirements**   |
 **Primary actor:**         | Poweruser
 **Description:**           | The poweruser deletes a section from a proof.
 **Trigger:**               | The poweruser wants to delete an unnecessary section.
@@ -86,6 +92,7 @@ Use case ID: name          | UC-6: Delete section from proof
 ## Use Case 7
 Use case ID: name          | UC-7: Link together two sections in a proof
 :--- | :---
+**Related requirements**   |
 **Primary actor:**         | Poweruser
 **Description:**           | The poweruser links together two sections in a proof.
 **Trigger:**               | The poweruser wants to link together sections in a proof in order to bring out the dependencies in the proof.
@@ -100,6 +107,7 @@ Use case ID: name          | UC-7: Link together two sections in a proof
 ## Use Case 8
 Use case ID: name          | UC-8: Link together two sections from two different proofs.
 :--- | :---
+**Related requirements**   |
 **Primary actor:**         | Poweruser
 **Description:**           | The poweruser links together two sections from two different proofs.
 **Trigger:**               | The poweruser wants to link together sections from different proofs in order to bring out the dependencies between proofs.
@@ -114,6 +122,7 @@ Use case ID: name          | UC-8: Link together two sections from two different
 ## Use Case 9
 Use case ID: name          | UC-9: Comment a section of a proof
 :--- | :---
+**Related requirements**   |
 **Primary actor:**         | Poweruser
 **Description:**           | The poweruser comments a section of a proof.
 **Trigger:**               | The poweruser wants to comment a section of a proof in order to bring out possible mistakes in the section.
@@ -128,6 +137,7 @@ Use case ID: name          | UC-9: Comment a section of a proof
 ## Use Case 10
 Use case ID: name          | UC-10: Resolve a comment
 :--- | :---
+**Related requirements**   |
 **Primary actor:**         | Poweruser
 **Description:**           | The poweruser resolves a comment added to a section of a proof.
 **Trigger:**               | The poweruser has corrected the mistake in the commented section and wants to mark the comment resolved.
