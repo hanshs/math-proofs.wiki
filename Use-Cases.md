@@ -1,7 +1,7 @@
 ## Use Case 1
 Use case ID: name          | UC-1: Open existing proof
 :--- | :---
-**Related requirements**   |
+**Related requirements**   | [FR-1](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_1)
 **Primary actor:**         | User
 **Description:**           | The user opens a proof available in the system.
 **Trigger:**               | The user wants to open a proof for either reading or editing.
