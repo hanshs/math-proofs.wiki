@@ -4,9 +4,7 @@ There will be two user roles in the system: poweruser and user. The poweruser in
 
 ### Proof Management
 
-[Take me there](#there_you_go)
-
-* FR-1: As a user I want to open existing proofs so that I can read them.
+* <a name="fr_1"></a>FR-1: As a user I want to open existing proofs so that I can read them.
 [UC-1](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-1),
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-1)
 * FR-2: As a user I want to search existing proofs so that I can find the needed proof quickly.
