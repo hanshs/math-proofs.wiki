@@ -1,3 +1,5 @@
+<a name="there_you_go"></a>Take me there
+
 ## Use Case 1
 Use case ID: name          | UC-1: Open existing proof
 :--- | :---
