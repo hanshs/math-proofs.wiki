@@ -4,7 +4,7 @@ There will be two user roles in the system: poweruser and user. The poweruser in
 
 ### Proof Management
 
-<a name="there_you_go"></a>Take me there
+[Take me there](#there_you_go)
 
 * FR-1: As a user I want to open existing proofs so that I can read them.
 [UC-1](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-1),
