@@ -7,48 +7,48 @@ There will be two user roles in the system: poweruser and user. The poweruser in
 * <a name="fr_1"></a>FR-1: As a user I want to open existing proofs so that I can read them.
 [UC-1](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-1),
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-1)
-* FR-2: As a user I want to search existing proofs so that I can find the needed proof quickly.
+* <a name="fr_2"></a>FR-2: As a user I want to search existing proofs so that I can find the needed proof quickly.
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-2)
-* FR-3: As a poweruser I want to add new proofs so that I can learn writing proofs.
+* <a name="fr_3"></a>FR-3: As a poweruser I want to add new proofs so that I can learn writing proofs.
 [UC-2](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-2),
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-3)
-* FR-4: As a poweruser I want to edit existing proofs so that I can correct mistakes.
+* <a name="fr_4"></a>FR-4: As a poweruser I want to edit existing proofs so that I can correct mistakes.
 [UC-3](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-3),
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-4)
-* FR-5: As a poweruser I want to write proofs using [LateX](https://www.latex-project.org/about/) so that the proofs will have a professional look.
+* <a name="fr_5"></a>FR-5: As a poweruser I want to write proofs using [LateX](https://www.latex-project.org/about/) so that the proofs will have a professional look.
 [UC-4](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-4),
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-5)
 
 ### Proof Section Management
 
-* FR-6: As a poweruser I want to add new sections to proofs so that I can create well-structured proofs.
+* <a name="fr_6"></a>FR-6: As a poweruser I want to add new sections to proofs so that I can create well-structured proofs.
 [UC-5](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-5),
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-6)
-* FR-7: As a poweruser I want to delete sections from a proof so that I can remove unnecessary parts from it.
+* <a name="fr_7"></a>FR-7: As a poweruser I want to delete sections from a proof so that I can remove unnecessary parts from it.
 [UC-6](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-6),
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-7)
-* FR-8: As a poweruser I want to link together two sections in a proof so that I can bring out the dependencies within the proof.
+* <a name="fr_8"></a>FR-8: As a poweruser I want to link together two sections in a proof so that I can bring out the dependencies within the proof.
      * The sections can refer to either main or subsections.
 [UC-7](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-7),
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-8)
-* FR-9: As a poweruser I want to link together a section of one proof and a (section of a) different proof so that I can bring out the dependencies between different proofs.
+* <a name="fr_9"></a>FR-9: As a poweruser I want to link together a section of one proof and a (section of a) different proof so that I can bring out the dependencies between different proofs.
 [UC-8](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-8),
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-9)
 
 ### Comment Management
 
-* FR-10: As a poweruser I want to add comments to a section of a proof so that I can refer to a possible mistake in the proof.
+* <a name="fr_10"></a>FR-10: As a poweruser I want to add comments to a section of a proof so that I can refer to a possible mistake in the proof.
 [UC-9](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-9),
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-10)
-* FR-11: As a poweruser I want to resolve comments so that I can show that the mistakes have been corrected.
+* <a name="fr_11"></a>FR-11: As a poweruser I want to resolve comments so that I can show that the mistakes have been corrected.
 [UC-10](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-10),
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-11)
-* FR-12: As a poweruser I want to save the current view of the proof so that I can continue editing the proof later.
+* <a name="fr_12"></a>FR-12: As a poweruser I want to save the current view of the proof so that I can continue editing the proof later.
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-12)
 
 ### User Management
 
-* FR-13: As a poweruser I want to log in to the system so that I can edit and comment the proofs.
+* <a name="fr_13"></a>FR-13: As a poweruser I want to log in to the system so that I can edit and comment the proofs.
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-13)
 
 <br>
