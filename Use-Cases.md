@@ -1,23 +1,23 @@
 ## Use Case 1
 Use case ID: name          | UC-1: Open existing proof
 :--- | :---
-**Related requirements**   | [FR-1](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_1)
+**Related requirements:**  | [FR-1](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_1)
 **Primary actor:**         | User
 **Description:**           | The user opens a proof available in the system.
 **Trigger:**               | The user wants to open a proof for either reading or editing.
 **Precondition:**          | The user is on the main page. At least one proof has been added before.
 **Postcondition:**         | The user can start reading or editing the opened proof.
 **Main scenario:**         | 1. The user sees a list of proofs on the main page.<br>2. The system enables the user to choose the proof they want to open.<br>3. The user chooses the proof they want to open.<br>4. The system displays the proof for the user.<br>5. The system enables the user to expand the proof sections.<br>6. The system enables the user to close the proof.
-**Alternative scenarios:** | If the user is logged in to the system when opening a proof, the system also enables the user to start editing the proof.
+**Alternative scenarios:** | a. If the user is logged in to the system when opening a proof, the system also enables the user to start editing the proof.<br>b. If the user is logged in to the system when opening a proof, the system also enables the user to delete the proof from the system.
 **Priority:**              | Must
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-1) |
-**Mockups**                | [Main page](https://user-images.githubusercontent.com/56925759/136181145-e4dbcbab-6758-4552-a8bc-61f5e61dcf54.png),<br>[viewing proof](https://user-images.githubusercontent.com/56925759/136181386-754da957-baf5-4fbc-965e-3d0452e884c9.png)
+**Mockups**                | [Main page](https://user-images.githubusercontent.com/56925759/136181145-e4dbcbab-6758-4552-a8bc-61f5e61dcf54.png), [viewing proof](https://user-images.githubusercontent.com/56925759/136648206-5bbc9cca-bd43-4fa2-9116-6f2bf77ef98d.png)
 <br>
 
 ## Use Case 2
 Use case ID: name          | UC-2: Add a new proof
 :--- | :---
-**Related requirements**   |
+**Related requirements:**   | [FR-3](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_3)
 **Primary actor:**         | Poweruser
 **Description:**           | The poweruser creates a new proof and saves it to the system.
 **Trigger:**               | The poweruser wants create a new proof for either learning or teaching purposes.
@@ -27,12 +27,13 @@ Use case ID: name          | UC-2: Add a new proof
 **Alternative scenarios:** | If the poweruser chooses to discard the proof, the system will not save the proof and displays the main page. 
 **Priority:**              | Must
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-2) |
+**Mockups**                | [Add proof](https://user-images.githubusercontent.com/56925759/136649183-fec5c66a-b93e-4cfd-9ab4-467566c764e0.png)
 <br>
 
 ## Use Case 3
 Use case ID: name          | UC-3: Edit an existing proof
 :--- | :---
-**Related requirements**   |
+**Related requirements:**   | [FR-1](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_1), [FR-4](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_4), [FR-5](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_5), [FR-12](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_12)
 **Primary actor:**         | Poweruser
 **Description:**           | The poweruser edits a proof in the system.
 **Trigger:**               | The poweruser needs to make changes to a proof that has been added to the system before.
@@ -47,7 +48,7 @@ Use case ID: name          | UC-3: Edit an existing proof
 ## Use Case 4
 Use case ID: name          | UC-4: Write proofs in LaTeX
 :--- | :---
-**Related requirements**   |
+**Related requirements:**   | [FR-5](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_5), [FR-3](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_3), [FR-4](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_4)
 **Primary actor:**         | Poweruser
 **Description:**           | When editing or creating proofs the poweruser uses LaTeX syntax.
 **Trigger:**               | The proofs need to have a professional look and LaTeX is common for writing mathematical texts.
@@ -62,7 +63,7 @@ Use case ID: name          | UC-4: Write proofs in LaTeX
 ## Use Case 5
 Use case ID: name          | UC-5: Add new section to proof
 :--- | :---
-**Related requirements**   |
+**Related requirements:**   | [FR-6](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_6), [FR-3](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_3), [FR-4](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_4), [FR-5](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_5), [FR-12](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_12)
 **Primary actor:**         | Poweruser
 **Description:**           | The poweruser adds a new section to a proof.
 **Trigger:**               | The poweruser wants to add a new section in order to write well structured proofs.
@@ -77,7 +78,7 @@ Use case ID: name          | UC-5: Add new section to proof
 ## Use Case 6
 Use case ID: name          | UC-6: Delete section from proof
 :--- | :---
-**Related requirements**   |
+**Related requirements:**   | [FR-7](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_7), [FR-4](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_4)
 **Primary actor:**         | Poweruser
 **Description:**           | The poweruser deletes a section from a proof.
 **Trigger:**               | The poweruser wants to delete an unnecessary section.
@@ -92,7 +93,7 @@ Use case ID: name          | UC-6: Delete section from proof
 ## Use Case 7
 Use case ID: name          | UC-7: Link together two sections in a proof
 :--- | :---
-**Related requirements**   |
+**Related requirements:**   | [FR-8](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_8)
 **Primary actor:**         | Poweruser
 **Description:**           | The poweruser links together two sections in a proof.
 **Trigger:**               | The poweruser wants to link together sections in a proof in order to bring out the dependencies in the proof.
@@ -107,7 +108,7 @@ Use case ID: name          | UC-7: Link together two sections in a proof
 ## Use Case 8
 Use case ID: name          | UC-8: Link together two sections from two different proofs.
 :--- | :---
-**Related requirements**   |
+**Related requirements:**   | [FR-9](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_9)
 **Primary actor:**         | Poweruser
 **Description:**           | The poweruser links together two sections from two different proofs.
 **Trigger:**               | The poweruser wants to link together sections from different proofs in order to bring out the dependencies between proofs.
@@ -122,7 +123,7 @@ Use case ID: name          | UC-8: Link together two sections from two different
 ## Use Case 9
 Use case ID: name          | UC-9: Comment a section of a proof
 :--- | :---
-**Related requirements**   |
+**Related requirements:**  | [FR-10](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_10), [FR-11](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_11)
 **Primary actor:**         | Poweruser
 **Description:**           | The poweruser comments a section of a proof.
 **Trigger:**               | The poweruser wants to comment a section of a proof in order to bring out possible mistakes in the section.
@@ -137,7 +138,7 @@ Use case ID: name          | UC-9: Comment a section of a proof
 ## Use Case 10
 Use case ID: name          | UC-10: Resolve a comment
 :--- | :---
-**Related requirements**   |
+**Related requirements:**  | [FR-11](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_11), [FR-10](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_10)
 **Primary actor:**         | Poweruser
 **Description:**           | The poweruser resolves a comment added to a section of a proof.
 **Trigger:**               | The poweruser has corrected the mistake in the commented section and wants to mark the comment resolved.
@@ -147,4 +148,19 @@ Use case ID: name          | UC-10: Resolve a comment
 **Alternative scenarios:** | If the poweruser chooses to discard the changes the system will not save the resolved state of the comment and displays the proof with the unresolved comment.
 **Priority:**              | Must
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-10) |
+<br>
+
+## Use Case 11
+Use case ID: name          | UC-11: Delete a proof
+:--- | :---
+**Related requirements:**  | [FR-14](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_14), [FR-4](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_4)
+**Primary actor:**         | Poweruser
+**Description:**           | The poweruser deletes a proof from the system.
+**Trigger:**               | The poweruser does not need the proof in the system anymore and deletes it.
+**Precondition:**          | There is at least one proof in the system and the poweruser is viewing it.
+**Postcondition:**         | The system has marked the status of the proof as deleted and the poweruser can no longer see it in the system. 
+**Main scenario:**         | 1. The poweruser is viewing the proof after following the steps 1. - 4. in [UC-1](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-1)<br>2. The system enables the user to delete the proof.<br>3. The poweruser chooses to delete the proof.<br>4. The system enables the poweruser to confirm the deletion.<br>5. The poweruser confirms the deletion.<br>6. The system changes the status of the proof to deleted in the database and displays information about the deletion of the proof.<br>7. The poweruser can no longer see the proof in the system.
+**Alternative scenarios:** | If the poweruser chooses to discard the deletion, the system will not change the status of the proof in the database and the poweruser can still see the proof in the system.
+**Priority:**              | Must
+[**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-11) |
 <br>
