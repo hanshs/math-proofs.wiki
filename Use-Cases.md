@@ -1,33 +1,33 @@
 ## Use Case 1
 Use case ID: name          | UC-1: Open existing proof
 :--- | :---
-**Related requirements:**  | [FR-1](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_1)
+**Related requirements:**  | [FR-1](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_1), [FR-4](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_4), [FR-6](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_6), [FR-7](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_7), [FR-8](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_8), [FR-9](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_9), [FR-10](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_10), [FR-11](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_11), [FR-14](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_14)
 **Primary actor:**         | User
 **Description:**           | The user opens a proof available in the system.
 **Trigger:**               | The user wants to open a proof for either reading or editing.
 **Precondition:**          | The user is on the main page. At least one proof has been added before.
 **Postcondition:**         | The user can start reading or editing the opened proof.
-**Main scenario:**         | 1. The user sees a list of proofs on the main page.<br>2. The system enables the user to choose the proof they want to open.<br>3. The user chooses the proof they want to open.<br>4. The system displays the proof for the user.<br>5. The system enables the user to expand the proof sections.<br>6. The system enables the user to close the proof.
-**Alternative scenarios:** | a. If the user is logged in to the system when opening a proof, the system also enables the user to start editing the proof.<br>b. If the user is logged in to the system when opening a proof, the system also enables the user to delete the proof from the system.
+**Main scenario:**         | 1. The system retrieves a list of all the proofs from the database and displays the proofs for the user on their device's screen.<br>2. The system enables the user to choose the proof they want to open.<br>3. The user chooses the proof they want to open.<br>4. The system retrieves the selected proof from the database and displays the proof for the user.<br>5. The system enables the user to expand the proof sections.<br>6. The system enables the user to close the proof.
+**Alternative scenarios:** | If the user is logged in to the system:<br>5a. the system enables the user to edit the proof.<br>5b. the system enables the user to delete the proof from the system.
 **Priority:**              | Must
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-1) |
-**Mockups**                | [Main page](https://user-images.githubusercontent.com/56925759/136181145-e4dbcbab-6758-4552-a8bc-61f5e61dcf54.png), [viewing proof](https://user-images.githubusercontent.com/56925759/136648206-5bbc9cca-bd43-4fa2-9116-6f2bf77ef98d.png)
+**Mockups:**                | [Main page](https://user-images.githubusercontent.com/56925759/136181145-e4dbcbab-6758-4552-a8bc-61f5e61dcf54.png), [viewing proof](https://user-images.githubusercontent.com/56925759/136648206-5bbc9cca-bd43-4fa2-9116-6f2bf77ef98d.png)
 <br>
 
 ## Use Case 2
 Use case ID: name          | UC-2: Add a new proof
 :--- | :---
-**Related requirements:**   | [FR-3](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_3)
+**Related requirements:**   | [FR-3](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_3), [FR-12](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_12)
 **Primary actor:**         | Poweruser
 **Description:**           | The poweruser creates a new proof and saves it to the system.
 **Trigger:**               | The poweruser wants create a new proof for either learning or teaching purposes.
 **Precondition:**          | The poweruser is on the main page.
-**Postcondition:**         | The system has saved the proof to the database and displays the proof for the user on their device's screen.
-**Main scenario:**         | 1. The poweruser is on the main page of the system.<br>2. The system enables the poweruser to add a new proof.<br>3. The poweruser chooses to add a new proof.<br>4. The system displays the page for creating a new proof with a section for the theorem and a section for the first step of the proof.<br>5. The poweruser types in the theorem.<br>6. The poweruser types in the step of the proof.<br>7. The system enables the poweruser to add a new section, a new subsection or a comment. <br>8. The poweruser makes the choice and the system responds accordingly:<br>_8.1 for adding a new section - a new blank section will be added to the same level of the current section -> back to step 6._<br>_8.2 for adding a new subsection - a new blank section will be added one level below the current section -> back to step 6._<br>_8.3 'Add comment' - the system enables the user to add a comment._<br>9. The system enables the poweruser to save the proof or discard it.<br>10. The poweruser chooses to save the proof.<br> 11. The proof will be saved and the poweruser can see the proof on the display of their device.
-**Alternative scenarios:** | If the poweruser chooses to discard the proof, the system will not save the proof and displays the main page. 
+**Postcondition:**         | The system has saved the proof to the database and displays the proof for the poweruser on their device's screen.
+**Main scenario:**         | 1. The poweruser is on the main page of the system.<br>2. The system enables the poweruser to add a new proof.<br>3. The poweruser chooses to add a new proof.<br>4. The system displays the page for creating a new proof with a section for the theorem and a section for the first step of the proof.<br>5. The poweruser types in the theorem.<br>6. The poweruser types in the step of the proof.<br>7. The system enables the poweruser to add a new section, a new subsection, add a comment or delete the section. <br>8. The poweruser makes the choice and the system responds accordingly:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8.1 'Add new section' - a new blank section will be added to the same level of the current section -> [UC-5](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-5) + back to step 6.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8.2 'Add new subsection' - a new blank section will be added one level below the current section -> [UC-5](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-5) + back to step 6.<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8.3 'Add comment' - the system enables the poweruser to add a comment -> [UC-9](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-9).<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8.4 'Delete section' - the system enables the poweruser to delete the section -> [UC-11](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-11).<br>9. The system enables the poweruser to save the proof or discard it.<br>10. The poweruser chooses to save the proof.<br> 11. The system saves the proof to the database and displays the proof for the poweruser on their device's screen.
+**Alternative scenarios:** | 9a. If the poweruser chooses to discard the proof, the system will not save the proof to the database and displays the main page for the poweruser on their device's screen. 
 **Priority:**              | Must
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-2) |
-**Mockups**                | [Add proof](https://user-images.githubusercontent.com/56925759/136649183-fec5c66a-b93e-4cfd-9ab4-467566c764e0.png)
+**Mockups:**                | [Add proof](https://user-images.githubusercontent.com/56925759/136658338-0823bd5a-cdd3-424d-abff-3072b43ca2da.png)
 <br>
 
 ## Use Case 3
@@ -36,28 +36,30 @@ Use case ID: name          | UC-3: Edit an existing proof
 **Related requirements:**   | [FR-1](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_1), [FR-4](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_4), [FR-5](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_5), [FR-12](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_12)
 **Primary actor:**         | Poweruser
 **Description:**           | The poweruser edits a proof in the system.
-**Trigger:**               | The poweruser needs to make changes to a proof that has been added to the system before.
-**Precondition:**          | The poweruser is logged on to the system and on the main page. At least one proof has been added before.
-**Postcondition:**         | The changes made to the proof have been saved to the database by the system.
-**Main scenario:**         | 1. The poweruser opens an existing proof as described in [UC-1](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-1) (steps 1-5).<br>2. The poweruser chooses to edit the proof.<br>3. The system enables the poweruser to edit all the sections in the proof.<br> 4. The user edits the needed section(s).<br>5. The system enables the poweruser to save the changes.<br>6. The system enables the poweruser to discard the changes.<br>7. The user saves the changes.<br>8. The system saves the changes to the database and displays the proof for the poweruser.
-**Alternative scenarios:** | If the poweruser chooses to discard the changes the system will not save the changes to the database and displays the proof for the poweruser.
+**Trigger:**               | The poweruser needs to make changes to a proof that which is already available in the system.
+**Precondition:**          | The poweruser is logged on to the system and on the main page. At least one proof is available in the system.
+**Postcondition:**         | The system has saved the changes to the database and displays the proof for the poweruser on their device's screen.
+**Main scenario:**         | 1. The poweruser opens an existing proof as described in [UC-1](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-1) (steps 1-4).<br>2. The system enables the poweruser to edit the proof.<br>3. The poweruser chooses to edit the proof.<br>4. The system enables the poweruser to edit all the sections in the proof.<br> 5. The poweruser edits the needed section(s).<br>6. The system enables the poweruser to save the changes or discard the changes.<br>7. The poweruser saves the changes.<br>8. The system saves the changes to the database and displays the proof for the poweruser on their device's screen.
+**Alternative scenarios:** | 6a. If the poweruser chooses to discard the changes, the system will not save the changes to the database and displays the proof for the poweruser on their device's screen.
 **Priority:**              | Must
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-3) |
+**Mockups:**                | [Edit proof](https://user-images.githubusercontent.com/56925759/136658549-f696d959-9bfd-4b5f-b2f4-b290b7c541ec.png)
 <br>
 
 ## Use Case 4
 Use case ID: name          | UC-4: Write proofs in LaTeX
 :--- | :---
-**Related requirements:**   | [FR-5](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_5), [FR-3](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_3), [FR-4](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_4)
+**Related requirements:**   | [FR-3](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_3), [FR-4](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_4), [FR-5](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_5)
 **Primary actor:**         | Poweruser
 **Description:**           | When editing or creating proofs the poweruser uses LaTeX syntax.
 **Trigger:**               | The proofs need to have a professional look and LaTeX is common for writing mathematical texts.
 **Precondition:**          | The poweruser is either creating a new proof or editing an existing one.
-**Postcondition:**         | The system displays the proof text as the compiled version of the written LaTeX code. 
+**Postcondition:**         | The system displays the proof text with the compiled version of the written LaTeX code. 
 **Main scenario:**         | 1. The poweruser has started either editing an existing proof as described in [UC-3](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-3) (steps 1 - 3) or adding a new proof as described in [UC-2](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-2) (steps 1 - 4). <br>2. The poweruser types in the text to the needed section using LaTeX syntax<br>3. The system enables the poweruser to see the compiled version of the text before saving it.<br>4. The poweruser checks the compiled version of the text.<br>5. The system enables the user to continue writing the text in LaTeX syntax.<br>6. The system enables the user to save or discard the changes as described in [UC-2](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-2) (steps 9 - 11).
-**Alternative scenarios:** | None
+**Alternative scenarios:** | 3a. If the poweruser has typed in the LaTeX syntax incorrectly, the system will display the compilation error for the poweruser.
 **Priority:**              | Must
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-4) |
+**Mockups:**                | [LaTeX before compiling](https://user-images.githubusercontent.com/56925759/136658992-d16af81a-6d05-4e6e-a673-555beef19956.png), [LaTeX after compiling](https://user-images.githubusercontent.com/56925759/136659008-216777dd-5f23-46e2-a968-d842bbaf5e4e.png)
 <br>
 
 ## Use Case 5
@@ -69,25 +71,27 @@ Use case ID: name          | UC-5: Add new section to proof
 **Trigger:**               | The poweruser wants to add a new section in order to write well structured proofs.
 **Precondition:**          | The poweruser is editing a proof.
 **Postcondition:**         | The system has added a new section to the proof and the poweruser can start editing it. 
-**Main scenario:**         | 1. The poweruser has started editing a proof. <br>2. The system enables the poweruser to add a new section/subsection to a selected section of the proof.<br>3. The user chooses to add a new section.<br>4. The system adds a new section to the proof on the same level as the selected section.<br>5. The user starts editing the newly added section.
-**Alternative scenarios:** | If the user chooses to add a new subsection to the selected section then the system adds a new section one level below the selected section.
+**Main scenario:**         | 1. The poweruser has started editing a proof. <br>2. The system enables the poweruser to add a new section/subsection to a selected section of the proof.<br>3. The poweruser chooses to add a new section.<br>4. The system adds a new section to the proof on the same level as the selected section.<br>5. The poweruser starts editing the newly added section.
+**Alternative scenarios:** | 3a. If the poweruser chooses to add a new subsection to the selected section then the system adds a new section one level below the selected section.
 **Priority:**              | Must
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-5) |
+**Mockups:**               | [Before adding new section/subsection](https://user-images.githubusercontent.com/56925759/136659963-65a21eea-0182-4273-af32-759fa3022488.png), [after adding new section](https://user-images.githubusercontent.com/56925759/136659970-77534bc7-c626-4cb2-af2e-671eeeaa4423.png), [after adding new subsection](https://user-images.githubusercontent.com/56925759/136659971-e379b926-5cbc-4842-af4b-2f61f229b5b3.png)
 <br>
 
 ## Use Case 6
-Use case ID: name          | UC-6: Delete section from proof
+Use case ID: name          | UC-6: Delete a section from proof
 :--- | :---
 **Related requirements:**   | [FR-7](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_7), [FR-4](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_4)
 **Primary actor:**         | Poweruser
 **Description:**           | The poweruser deletes a section from a proof.
 **Trigger:**               | The poweruser wants to delete an unnecessary section.
 **Precondition:**          | The poweruser is editing a proof.
-**Postcondition:**         | The system has deleted the section from the proof. 
-**Main scenario:**         | 1. The poweruser has started editing a proof. <br>2. The system enables the poweruser to remove a section from the proof.<br>3. The user chooses to remove a section.<br>4. The system removes the section from the proof and the user can no longer see it on the proof.<br>5. The system enables the poweruser to readd the deleted section.
-**Alternative scenarios:** | If the poweruser chooses to readd the deleted section the section will be added back to the same place in the proof that it was removed from.
+**Postcondition:**         | The system has marked the section as deleted in the database and displays the proof without the deleted section for the poweruser on their device's screen. 
+**Main scenario:**         | 1. The poweruser has started editing a proof. <br>2. The system enables the poweruser to delete a section from the proof.<br>3. The user chooses to delete a section.<br>4. The system enables the poweruser to confirm or cancel the deletion.<br>5. The poweruser confirms the deletion.<br>6. The system marks the proof as deleted in the database and displays the proof without the deleted section for the poweruser on their device's screen.
+**Alternative scenarios:** | 4a. If the poweruser chooses to cancel the deletion, the system will not make any changes to the database and displays the proof with the section for the poweruser on their device's screen.
 **Priority:**              | Must
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-6) |
+**Mockups:**               | [Before deleting the section](https://user-images.githubusercontent.com/56925759/136661151-889c3bff-9a13-46c3-a89b-d97fc30509f2.png), [confirm deletion](https://user-images.githubusercontent.com/56925759/136661149-c8bbabaa-a464-45ca-b0bc-55e8d502db08.png), [after deleting the section](https://user-images.githubusercontent.com/56925759/136661147-a7735abf-00ac-4d13-b5a1-cf109dfec486.png)
 <br>
 
 ## Use Case 7
@@ -129,10 +133,11 @@ Use case ID: name          | UC-9: Comment a section of a proof
 **Trigger:**               | The poweruser wants to comment a section of a proof in order to bring out possible mistakes in the section.
 **Precondition:**          | There is at least one proof in the system and the poweruser is editing it.
 **Postcondition:**         | The system has saved the comment to the database and displays the proof for the poweruser. 
-**Main scenario:**         | 1. The poweruser has started editing a proof.<br>2. The system enables the poweruser to add comments to the sections of the proofs.<br>3. The poweruser adds a comment to the needed section.<br>4. The system enables the poweruser to save or discard the comment.<br>5. The poweruser chooses to save the comment.<br>6. The system will save the comment to the database and displays the proof with the newly added comment.
-**Alternative scenarios:** | If the poweruser chooses to discard the comment, the system will not save the comment to the database and displays the proof without the comment.
+**Main scenario:**         | 1. The poweruser has started editing a proof.<br>2. The system enables the poweruser to add comments to the sections of the proofs.<br>3. The system enables the poweruser to type in the comment for the selected section.<br>4. The poweruser adds a comment to the needed section.<br>5. The system enables the poweruser to save or discard the comment.<br>6. The poweruser chooses to save the comment.<br>7. The system will save the comment to the database and displays the proof with the newly added comment.
+**Alternative scenarios:** | 5a. If the poweruser chooses to discard the comment, the system will not save the comment to the database and displays the proof without the comment.
 **Priority:**              | Must
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-9) |
+**Mockups:**               |  [Type in and save comment](https://user-images.githubusercontent.com/56925759/136664565-7a014178-fc52-4d84-b646-9dfbcfe2d5ee.png), [saved comment](https://user-images.githubusercontent.com/56925759/136664560-240ebc2b-7c20-4336-a849-2cf0fbbb6c80.png)
 <br>
 
 ## Use Case 10
