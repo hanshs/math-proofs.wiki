@@ -88,7 +88,7 @@ Use case ID: name          | UC-6: Delete a section from proof
 **Precondition:**          | The poweruser is editing a proof.
 **Postcondition:**         | The system has marked the section as deleted in the database and displays the proof without the deleted section for the poweruser on their device's screen. 
 **Main scenario:**         | 1. The poweruser has started editing a proof. <br>2. The system enables the poweruser to delete a section from the proof.<br>3. The user chooses to delete a section.<br>4. The system enables the poweruser to confirm or cancel the deletion.<br>5. The poweruser confirms the deletion.<br>6. The system marks the proof as deleted in the database and displays the proof without the deleted section for the poweruser on their device's screen.
-**Alternative scenarios:** | 4a. If the poweruser chooses to cancel the deletion, the system will not make any changes to the database and displays the proof with the section for the poweruser on their device's screen.
+**Alternative scenarios:** | 3a. If the poweruser chooses to delete a section that has subsections, the system will inform the poweruser about it and will enable the poweruser to choose whether they want to continue or not.<br>3b If the poweruser chooses to delete a section that is linked to a section in another proof, the system will not enable the poweruser to continue with deleting the section.<br>4a. If the poweruser chooses to cancel the deletion, the system will not make any changes to the database and displays the proof with the section for the poweruser on their device's screen.
 **Priority:**              | Must
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-6) |
 **Mockups:**               | [Before deleting the section](https://user-images.githubusercontent.com/56925759/136661151-889c3bff-9a13-46c3-a89b-d97fc30509f2.png), [confirm deletion](https://user-images.githubusercontent.com/56925759/136661149-c8bbabaa-a464-45ca-b0bc-55e8d502db08.png), [after deleting the section](https://user-images.githubusercontent.com/56925759/136661147-a7735abf-00ac-4d13-b5a1-cf109dfec486.png)
@@ -97,31 +97,33 @@ Use case ID: name          | UC-6: Delete a section from proof
 ## Use Case 7
 Use case ID: name          | UC-7: Link together two sections in a proof
 :--- | :---
-**Related requirements:**   | [FR-8](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_8)
+**Related requirements:**   | [FR-8](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_8), [FR-9](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_9)
 **Primary actor:**         | Poweruser
 **Description:**           | The poweruser links together two sections in a proof.
 **Trigger:**               | The poweruser wants to link together sections in a proof in order to bring out the dependencies in the proof.
 **Precondition:**          | The poweruser is editing a proof and at least two sections have already been added.
-**Postcondition:**         | The system has linked together the selected sections of the proof. 
-**Main scenario:**         | 1. The poweruser has started editing a proof.<br>2. The system enables the poweruser select a section for linking.<br>3. The poweruser selects the first section for linking.<br>4. The system enables the poweruser to select the second section for linking.<br>5. The poweruser selects the second section.<br>6. The system enables the user to confirm or discard the linking of the selected sections.<br>7. The poweruser confirms the linking.<br>8. The system links together the sections.
-**Alternative scenarios:** | If the poweruser chooses to discard the linking of the sections, the system will not link the selected sections together.
+**Postcondition:**         | The system has linked together the selected sections of the proof and displays the proof with the linking emphasized for the poweruser on their device's screen. 
+**Main scenario:**         | 1. The poweruser has started editing a proof.<br>2. The system enables the poweruser to select a section for linking.<br>3. The poweruser selects the first section for linking.<br>4. The system enables the poweruser to choose a proof of the other section. Among those is the same proof the poweruser is editing.<br>5. The poweruser chooses the same proof.<br>6. The system enables the poweruser to select the second section for linking.<br>7. The poweruser selects the second section.<br>8. The system enables the user to confirm or cancel the linking of the selected sections.<br>9. The poweruser confirms the linking.<br>10. The system links together the sections and displays the proof with the linking emphasized for the poweruser on their device's screen.
+**Alternative scenarios:** | 5a. If the poweruser chooses another proof, the system will enable the poweruser to select the section among the sections available in that proof, see [UC-8](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-8).<br>9a. If the poweruser chooses to discard the linking of the sections, the system will not link the selected sections together.
 **Priority:**              | Must
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-7) |
+**Mockups:**               | [Choosing sections](https://user-images.githubusercontent.com/56925759/136695401-ac2fb4db-524a-4eae-b17a-29a9d0e2d3ce.png), [after linking](https://user-images.githubusercontent.com/56925759/136696135-8d05c3c0-54ae-4926-88ef-2d246ab443c8.png)
 <br>
 
 ## Use Case 8
 Use case ID: name          | UC-8: Link together two sections from two different proofs.
 :--- | :---
-**Related requirements:**   | [FR-9](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_9)
+**Related requirements:**  | [FR-8](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_8), [FR-9](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_9)
 **Primary actor:**         | Poweruser
 **Description:**           | The poweruser links together two sections from two different proofs.
 **Trigger:**               | The poweruser wants to link together sections from different proofs in order to bring out the dependencies between proofs.
 **Precondition:**          | There are at least two proofs in the system and the poweruser is editing one of them.
-**Postcondition:**         | The system has linked together the selected sections from the two different proofs. 
-**Main scenario:**         | 1. The poweruser has started editing a proof.<br>2. The system enables the poweruser select a section from the proof being edited for linking.<br>3. The poweruser selects the first section for linking.<br>4. The system enables the poweruser to select select the proof the second section will be from.<br>5. The poweruser selects the proof.<br>6. The system enables the poweruser to select the section from the second proof.<br>7. The poweruser selects the needed section from the second proof.<br>8. The system enables the poweruser to confirm or discard the linking.<br>9. The poweruser chooses to confirm the linking.<br>10. The system links the two selected sections from different proofs together.
-**Alternative scenarios:** | If the poweruser chooses discard the linking of the sections, the system will not link the selected sections together.
+**Postcondition:**         | The system has linked together the selected sections from the two different proofs and displays the proof being edited for the poweruser on their device's screen. 
+**Main scenario:**         | 1. The poweruser has started editing a proof.<br>2. The system enables the poweruser to select a section for linking.<br>3. The poweruser selects the first section for linking.<br>4. The system enables the poweruser to choose a proof of the other section. Among those is the same proof the poweruser is editing.<br>5. The poweruser chooses another proof.<br>6. The system enables the poweruser to select the second section from the chosen proof.<br>7. The poweruser selects the second section.<br>8. The system enables the user to confirm or cancel the linking of the selected sections.<br>9. The poweruser confirms the linking.<br>10. The system links together the sections and displays the proof being edited for the poweruser on their device's screen.
+**Alternative scenarios:** | 5a. If the poweruser chooses the same proof, the system will enable the poweruser to select the section from the same proof, see [UC-7](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-7).<br>9a. If the poweruser chooses to discard the linking of the sections, the system will not link the selected sections together.
 **Priority:**              | Must
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-8) |
+**Mockups:**               | [Choosing sections](https://user-images.githubusercontent.com/56925759/136695675-db7e1a33-b767-4a83-982c-8c18d230e469.png), [after linking](https://user-images.githubusercontent.com/56925759/136696130-a727c474-eccf-4c40-8b54-cad59e6e46ba.png)
 <br>
 
 ## Use Case 9
@@ -148,11 +150,12 @@ Use case ID: name          | UC-10: Resolve a comment
 **Description:**           | The poweruser resolves a comment added to a section of a proof.
 **Trigger:**               | The poweruser has corrected the mistake in the commented section and wants to mark the comment resolved.
 **Precondition:**          | There is at least one proof with a commented section in the system and the poweruser is editing it.
-**Postcondition:**         | The system has saved the resolved comment status to the database and displays the proof for the poweruser. 
-**Main scenario:**         | 1. The poweruser has started editing a proof with a commented section.<br>2. The system enables the poweruser to edit the sections in the proof.<br>3. The poweruser edits the commented section of the proof.<br>4. The system enables the poweruser to mark the comment of that section as resolved.<br>5. The poweruser marks the comment resolved.<br>6. The system enables the poweruser to save or discard the changes.<br>7. The poweruser chooses to save the changes.<br>8. The system saves the contents of the section and the resolved comment state to the database and displays the proof with the resolved comment for the poweruser.
-**Alternative scenarios:** | If the poweruser chooses to discard the changes the system will not save the resolved state of the comment and displays the proof with the unresolved comment.
+**Postcondition:**         | The system has saved the resolved comment status to the database and displays the proof for the poweruser on their device's screen. 
+**Main scenario:**         | 1. The poweruser has started editing a proof with a commented section.<br>2. The system enables the poweruser read the comments of the sections.<br>3. The poweruser reads the comment.<br>4. The system enables the poweruser to mark the comment resolved.<br>5. The poweruser marks the comment resolved.<br>6. The system changes the status of the comment to resolved in the database and displays the proof without the newly resolved comment for the poweruser on their device's screen.
+**Alternative scenarios:** | None
 **Priority:**              | Must
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-10) |
+**Mockups:**               | [Resolving](https://user-images.githubusercontent.com/56925759/136696783-78ab0964-502f-447e-a256-84148998f0e2.png), [after resolving](https://user-images.githubusercontent.com/56925759/136696777-ab8699b3-a9ba-434a-97a5-8ceb0803ee79.png)
 <br>
 
 ## Use Case 11
@@ -164,8 +167,9 @@ Use case ID: name          | UC-11: Delete a proof
 **Trigger:**               | The poweruser does not need the proof in the system anymore and deletes it.
 **Precondition:**          | There is at least one proof in the system and the poweruser is viewing it.
 **Postcondition:**         | The system has marked the status of the proof as deleted and the poweruser can no longer see it in the system. 
-**Main scenario:**         | 1. The poweruser is viewing the proof after following the steps 1. - 4. in [UC-1](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-1)<br>2. The system enables the user to delete the proof.<br>3. The poweruser chooses to delete the proof.<br>4. The system enables the poweruser to confirm the deletion.<br>5. The poweruser confirms the deletion.<br>6. The system changes the status of the proof to deleted in the database and displays information about the deletion of the proof.<br>7. The poweruser can no longer see the proof in the system.
-**Alternative scenarios:** | If the poweruser chooses to discard the deletion, the system will not change the status of the proof in the database and the poweruser can still see the proof in the system.
+**Main scenario:**         | 1. The poweruser is viewing the proof after following the steps 1. - 4. in [UC-1](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-1).<br>2. The system enables the poweruser to delete the proof.<br>3. The poweruser chooses to delete the proof.<br>4. The system enables the poweruser to confirm the deletion.<br>5. The poweruser confirms the deletion.<br>6. The system changes the status of the proof to deleted in the database and displays information about the deletion of the proof.<br>7. The poweruser can no longer see the proof in the system.
+**Alternative scenarios:** | 5a. If the poweruser chooses to discard the deletion, the system will not change the status of the proof in the database and the poweruser can still see the proof in the system.<br>5b. If the poweruser confirms a deletion of a proof that has at least one section with a link to a section in a different proof, the system will not allow the poweruser to continue with the deletion and informs the poweruser about it.
 **Priority:**              | Must
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-11) |
+**Mockups:**               | [Deleting a proof](https://user-images.githubusercontent.com/56925759/136697569-041603dd-47ce-4b58-a798-18bc58cf4a9b.png), [after deletion](https://user-images.githubusercontent.com/56925759/136697565-1807bf40-0ef7-471b-84a7-a823d80ce37e.png)
 <br>
