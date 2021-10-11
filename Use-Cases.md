@@ -12,6 +12,7 @@ Use case ID: name          | UC-1: Open existing proof
 **Priority:**              | Must
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-1) |
 **Mockups:**                | [Main page](https://user-images.githubusercontent.com/56925759/136181145-e4dbcbab-6758-4552-a8bc-61f5e61dcf54.png), [viewing proof](https://user-images.githubusercontent.com/56925759/136648206-5bbc9cca-bd43-4fa2-9116-6f2bf77ef98d.png)
+**Acceptance test case:**   | [TC-1](https://github.com/hanshs/math-proofs/wiki/Acceptance-test-cases#acceptance-test-case-1)
 <br>
 
 ## Use Case 2
