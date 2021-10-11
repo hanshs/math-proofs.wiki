@@ -1,5 +1,5 @@
 ## Acceptance test case 1 
-**Test case ID:** 1
+**Test case ID:** TC-1
 
 **Use Case ID:** [UC-1](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-1)
 
