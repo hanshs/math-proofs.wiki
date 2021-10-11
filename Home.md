@@ -9,5 +9,7 @@ This is a repository for the project "Environment for structured mathematical pr
 * [Initial Time Estimates](https://github.com/hanshs/math-proofs/wiki/Initial-Time-Estimates)
 
 ## 2nd iteration
+
 * [Updated requirements](https://github.com/hanshs/math-proofs/wiki/Requirements/67b849f0cfacad1b3b8d4cab6fec9110180173e7)
 * [11 Use Cases](https://github.com/hanshs/math-proofs/wiki/Use-Cases) have been created for the current 14 Functional Requirements which is 78.6%. Links to mockups have been added to all available use cases.
+* [Release notes](https://github.com/hanshs/math-proofs/wiki/Release-notes)
