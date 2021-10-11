@@ -29,6 +29,7 @@ Use case ID: name          | UC-2: Add a new proof
 **Priority:**              | Must
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-2) |
 **Mockups:**                | [Add proof](https://user-images.githubusercontent.com/56925759/136658338-0823bd5a-cdd3-424d-abff-3072b43ca2da.png)
+**Acceptance test case:**   | [TC-2](https://github.com/hanshs/math-proofs/wiki/Acceptance-test-cases#acceptance-test-case-2)
 <br>
 
 ## Use Case 3
