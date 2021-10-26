@@ -19,6 +19,8 @@
   * If proofs are stored in a database, at least two user roles should be present, and not all users should have access to make changes to all proofs
 * Going through the initial list of functional requirements, clarifications and additions were made to those.
 
+## 26.10
+
 * Duration: 60 minutes
 * Attendees: client, Hans, Sander, Norman
 * Discussion of what has been done so far and what should be changed about it:
