@@ -1,5 +1,5 @@
 # 2nd iteration:
-[Deployment](https://math-proofs-ldsvx5rot-hanshs.vercel.app/)
+[Deployment](https://math-proofs.vercel.app/)
 
 ### Main View
 * On opening the application, a list of proofs is shown in the middle of the screen. 
