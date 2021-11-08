@@ -175,3 +175,35 @@ Use case ID: name          | UC-11: Delete a proof
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-11) |
 **Mockups:**               | [Deleting a proof](https://user-images.githubusercontent.com/56925759/136697569-041603dd-47ce-4b58-a798-18bc58cf4a9b.png), [after deletion](https://user-images.githubusercontent.com/56925759/136697565-1807bf40-0ef7-471b-84a7-a823d80ce37e.png)
 <br>
+
+## Use Case 12
+Use case ID: name          | UC-12: Search proofs
+:--- | :---
+**Related requirements:**  | [FR-2](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_2), [FR-4](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_4), [FR-12](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_12), [FR-14](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_14)
+**Primary actor:**         | User
+**Description:**           | The user searches for a proof they need to open.
+**Trigger:**               | The user needs to open a specific proof and wants to find it without going through the entire list of proofs in the system.
+**Precondition:**          | The user is on the main page. At least one proof has been added before.
+**Postcondition:**         | The system displays the searched proof for the user on their device's screen.
+**Main scenario:**         | 1. The system retrieves a list of all the proofs from the database and displays the proofs for the user on their device's screen.<br>2. The system enables the user add search filters in order to find the proof they need.<br>3. The user adds the filters.<br>4. The system retrieves a list of all the proofs that match the filtering condition(s) and displays them for the user on their device's screen.<br>5. The system enables the user to select the proof they need.<br>6. The user selects the proof they searched for and the system displays the proof for the user on their device's screen.
+**Alternative scenarios:** | If there are no proofs that match the given filter or there is a mistake in the filter the system notifies the user about it.
+**Priority:**              | Must
+[**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aissue+is%3Aopen+label%3AUC-12) |
+**Mockups:**                | [Main page](https://user-images.githubusercontent.com/56925759/140697374-14a8eb39-2d6b-4726-beb4-e31d5b2ace12.png), [searching for a proof](https://user-images.githubusercontent.com/56925759/140697378-ca41b88b-22f2-40ee-8702-d40a29987469.png), [no proofs found](https://user-images.githubusercontent.com/56925759/140699667-f9fd1c39-eabc-4ed3-bd43-4879f4734621.png)
+<br>
+
+## Use Case 13
+Use case ID: name          | UC-13: Save proof
+:--- | :---
+**Related requirements:**  | [FR-3](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_3), [FR-4](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_4), [FR-12](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_12) 
+**Primary actor:**         | Poweruser
+**Description:**           | The poweruser saves the proof they are currently editing.
+**Trigger:**               | The poweruser needs to save the proof in its current form.
+**Precondition:**          | The poweruser is editing a proof.
+**Postcondition:**         | The system displays the saved proof for the poweruser on their device's screen.
+**Main scenario:**         | 1. The poweruser has either stared adding a new proof ([UC-2](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-2)) or is editing an existing one ([UC-3](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-3)).<br>2. The system enables the poweruser to save or discard the current state of the proof.<br>3. The powerusers saves the current state of the proof.<br>4. The system saves the current state of the proof to the database and displays the proof for the poweruser on their device's screen.
+**Alternative scenarios:** | If the poweruser chooses to discard the changes, the system will not save the changes to the database and displays the proof as it originally was for the poweruser on their device's screen.
+**Priority:**              | Must
+[**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aissue+is%3Aopen+label%3AUC-13) |
+**Mockups:**                | [Editing](https://user-images.githubusercontent.com/56925759/140701929-7b6c93ea-e5b3-47e2-8994-df940449f268.png), [saved](https://user-images.githubusercontent.com/56925759/140701938-ffe4496c-6065-4c66-8b68-37bbf948c3ba.png)
+<br>
