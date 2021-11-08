@@ -207,3 +207,19 @@ Use case ID: name          | UC-13: Save proof
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aissue+is%3Aopen+label%3AUC-13) |
 **Mockups:**                | [Editing](https://user-images.githubusercontent.com/56925759/140701929-7b6c93ea-e5b3-47e2-8994-df940449f268.png), [saved](https://user-images.githubusercontent.com/56925759/140701938-ffe4496c-6065-4c66-8b68-37bbf948c3ba.png)
 <br>
+
+## Use Case 14
+Use case ID: name          | UC-14: Sign in
+:--- | :---
+**Related requirements:**  | [FR-3](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_3), [FR-4](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_4), [FR-5](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_5), [FR-6](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_6), [FR-7](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_7), [FR-8](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_8), [FR-9](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_9), [FR-10](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_10), [FR-11](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_11), [FR-12](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_12), [FR-13](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_13), [FR-14](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_14) 
+**Primary actor:**         | Poweruser
+**Description:**           | The poweruser signs in to the system.
+**Trigger:**               | The poweruser needs protect their work from being edited or removed by unaouthorized users.
+**Precondition:**          | The poweruser is on the main page of the system.
+**Postcondition:**         | The poweruser is signed in to the system and has access to add, edit and delete proofs.
+**Main scenario:**         | 1. The poweruser on the main page of the system.<br>2. The system enables the poweruser to sign in.<br>3. The powerusers chooses to sign in.<br>4. The system enables the poweruser to give their credentials.<br>5. The poweruser gives their credentials.<br>6. The system checks if the user is authorized to access the system and grants them poweruser access to the system.<br>7. The system displays the main page with the option to add proofs and sign out from the system.
+**Alternative scenarios:** | 6a. If the credentials are incorrect or the access rights are missing, the system notifies the poweruser about it and will not sign them in.
+**Priority:**              | Must
+[**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aissue+is%3Aopen+label%3AUC-14) |
+**Mockups:**                | [Main page before sign in](https://user-images.githubusercontent.com/56925759/140760763-424d873a-441c-4c94-bc66-7dfc195f4efc.png), [account confirmation](https://user-images.githubusercontent.com/56925759/140760758-4314235f-78a7-47ae-8550-4f00452d97ff.png), [main page after sign in](https://user-images.githubusercontent.com/56925759/140760825-38a5070a-b46c-4d2f-b118-59bb71a0d2f2.png)
+<br>
