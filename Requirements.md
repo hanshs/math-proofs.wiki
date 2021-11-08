@@ -8,6 +8,7 @@ There will be two user roles in the system: poweruser and user. The poweruser in
 [UC-1](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-1),
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-1)
 2. <a name="fr_2"></a>FR-2: As a user I want to search existing proofs so that I can find the needed proof quickly.
+[UC-12](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-12),
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-2)
 3. <a name="fr_3"></a>FR-3: As a poweruser I want to add new proofs so that I can learn writing proofs.
 [UC-2](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-2),
@@ -19,6 +20,7 @@ There will be two user roles in the system: poweruser and user. The poweruser in
 [UC-4](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-4),
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-5)
 6. <a name="fr_12"></a>FR-12: As a poweruser I want to save the current view of the proof so that I can continue editing the proof later.
+[UC-13](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-13),
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-12)
 7. <a name="fr_14"></a>FR-14: As a poweruser I want to delete a proof so that I do not have to see irrelevant information in the system.
 [UC-11](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-11),
