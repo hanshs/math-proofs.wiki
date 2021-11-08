@@ -53,6 +53,7 @@ There will be two user roles in the system: poweruser and user. The poweruser in
 ### User Management
 
 14. <a name="fr_13"></a>FR-13: As a poweruser I want to log in to the system so that I can edit and comment the proofs.
+[UC-14](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-14),
 [Tasks](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AFR-13)
 
 <br>
