@@ -27,20 +27,21 @@
 [Deployment]()
 
 ## New functionality
-### Signing in
+**Signing in**
 * On the main page there is a button for signing in. For signing in the user needs to first register using their GitHub account. After registration the users can sign in using sign in with GitHub.
 
-### Deleting theorems (_proofs_ in the previous version)
+**Deleting theorems (_proofs_ in the previous version)**
 * If the user is signed in and has opened a proof, there is a button for deleting the proof. If the user is not signed in, the deleting option is not available.
 
-### Deleting proof sections when creating a new theorem
+**Deleting proof sections when creating a new theorem**
 * When a signed in user is creating a new proof, it is possible to add and remove proof steps by clicking on the + or - buttons next to the proof steps respectively.
 
 ## Improvements
-### New structure for the theorem (_proof_ in the previous version)
+
+**New structure for the theorem (_proof_ in the previous version)**
 * The proof was renamed to theorem
 * The theorem consists of a claim and proof steps.
 * Each proof step can have 0 or more substeps.
 
-### Theorem preview when creating a new proof
+**Theorem preview when creating a new proof**
 * The preview of the theorem will be displayed below the section of theorem creation.
