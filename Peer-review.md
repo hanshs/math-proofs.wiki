@@ -7,10 +7,18 @@ The installation wizard is very nice, the .exe can be opened afterwards from the
 
 #### From source code:
 After configuring the paths and updating the dependencies, the application opened as promised with the suggested command. Some warnings were outputted in the terminal, but nothing critical nor red showed up.
-However, the error messages on the way were pretty cryptic (for example an ```Execution default-compile of goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile failed: Unsupported major.minor version 59.0``` error could be solved by refreshing JDK to a newer version).
+However, the some error messages on the way were pretty cryptic (for example an ```Execution default-compile of goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile failed: Unsupported major.minor version 59.0``` error could be solved by refreshing JDK to a newer version). 
 
+Installation test was performed on Windows 10 Home Build 19043. Maybe add some installation tips for MacOS or Linux users?
 
 ## Code review
+The code is well structured. Maybe controllers should be further separated into a 'controllers' folder, so 'App' can be a standalone launchable front-end in the ee.ut folder.
+
+Blocks of code are properly formatted and separated. Some methods are very long (for example startTimeline() in App.java and startEdit() in EventsController.java), which makes it hard to read. Maybe some sub-methods can be implemented for better readability?
+More comments wouldn't hurt and make code easier to understand. More empty lines can also give reader some breathing room.
+
+IntelliJ IDEA tool SpotBugs found 17 bugs from your code of which 15 are 'of concern' and 2 are 'troubling'. 
+From the 'of concern' bugs, many reference 'misuse of static fields' or 'storing reference to mutable object'. Maybe making your window instances extend Singleton class will fix this problem? 'Troubling' bugs are not concerning and irrelevant in the code context of your code, but still interesting to check through (Possible NullPointer dereference in App.java lines 304-309).
 
 ## Acceptance test
 Acceptance tests are based on the [release notes](https://github.com/krlkngro/interactive-timeline/wiki/Release-notes-(3rd-iteration)) of iteration 3.
