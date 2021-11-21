@@ -35,6 +35,7 @@ Acceptance tests are based on the [release notes](https://github.com/krlkngro/in
     * Sometimes after deleting the added picture, the resize button still stays there.
     * But this bug was mentioned in the release notes for iteration 3.
 * When the cursor is left for the first character of the text as shown in the image below, when pushing the left arrow, the tab switches to Settings (Sätted).
+
 ![](https://user-images.githubusercontent.com/56925759/142757670-b00354b1-c495-4ff1-b162-a9e2fd1ced53.JPG)
 
 ### Settings tab (Sätted)
