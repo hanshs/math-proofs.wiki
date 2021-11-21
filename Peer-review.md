@@ -6,8 +6,9 @@
 The installation wizard is very nice, the .exe can be opened afterwards from the installed directory. Everything worked as supposed to.
 
 #### From source code:
-((TODO))
-Setting up Maven is a challenge
+After configuring the paths and updating the dependencies, the application opened as promised with the suggested command. Some warnings were outputted in the terminal, but nothing critical nor red showed up.
+However, the error messages on the way were pretty cryptic (for example an ```Execution default-compile of goal org.apache.maven.plugins:maven-compiler-plugin:3.8.1:compile failed: Unsupported major.minor version 59.0``` error could be solved by refreshing JDK to a newer version).
+
 
 ## Code review
 
