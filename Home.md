@@ -19,3 +19,7 @@ This is a repository for the project "Environment for structured mathematical pr
 * [Release notes](https://github.com/hanshs/math-proofs/wiki/Release-notes#3rd-iteration)
 * Use cases 11 - 14 were created for the functional requirements that did not have them before.
 * Automated testing environment was set up, there is currently only one test that checks the rendering of a theorem. More tests will be added during iteration 4.
+
+## 4th iteration
+
+* [Peer review](https://github.com/hanshs/math-proofs/wiki/Peer-review)
