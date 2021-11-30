@@ -17,9 +17,10 @@ This is a repository for the project "Environment for structured mathematical pr
 ## 3rd iteration
 
 * [Release notes](https://github.com/hanshs/math-proofs/wiki/Release-notes#3rd-iteration)
-* Use cases 11 - 14 were created for the functional requirements that did not have them before.
+* Use cases 11 - 14 were created for the functional requirements that did not have them before. [Use cases.](https://github.com/hanshs/math-proofs/wiki/Use-Cases/9ce4fe3bbb44716256a29662184daf96fe3dc516)
 * Automated testing environment was set up, there is currently only one test that checks the rendering of a theorem. More tests will be added during iteration 4.
 
 ## 4th iteration
 
 * [Peer review](https://github.com/hanshs/math-proofs/wiki/Peer-review)
+* [Final use cases](https://github.com/hanshs/math-proofs/wiki/Use-Cases/) with the corrected usage of 'the system enables'.
