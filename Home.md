@@ -23,4 +23,5 @@ This is a repository for the project "Environment for structured mathematical pr
 ## 4th iteration
 
 * [Peer review](https://github.com/hanshs/math-proofs/wiki/Peer-review)
+* [Peer review response](https://github.com/hanshs/math-proofs/wiki/Peer-review-response)
 * [Final use cases](https://github.com/hanshs/math-proofs/wiki/Use-Cases/) with the corrected usage of 'the system enables'.
