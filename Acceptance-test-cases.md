@@ -69,6 +69,7 @@
     * The user is directed to the page where they can enter GitHub credentials
     * There is also an option to create a GitHub account
     * The user is not signed in to the system
+
 * **Initial system state/inputs**
     * The user has a GitHub account.
     * The user tries to sign in to the system, but inserts either the username or password incorrectly
