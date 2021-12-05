@@ -47,3 +47,31 @@
     * The number of proofs in the system is 5.
     * The id of the proof added latest is 5.
     * The system displays the main page for the poweruser.
+
+## Acceptance test case 3 
+**Test case ID:** TC-3
+
+**Use Case ID:** [UC-14](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-14)
+
+### Main success scenario tests
+* **Initial system state/inputs**
+    * The user is not logged in to the system.
+    * The user has a valid GitHub account.
+    * The user uses their GitHub account to sign in to the system.
+* **Expected system state/outputs**
+    * The user is logged in to the system.
+    * A button with the text 'Sign out' is present on the page of the system.
+### Alternative scenario tests
+* **Initial system state/inputs**
+    * The user does not have a GitHub account.
+    * The user tries to sign in to the system.
+* **Expected system state/outputs**
+    * The user is directed to the page where they can enter GitHub credentials
+    * There is also an option to create a GitHub account
+    * The user is not signed in to the system
+* **Initial system state/inputs**
+    * The user has a GitHub account.
+    * The user tries to sign in to the system, but inserts either the username or password incorrectly
+* **Expected system state/outputs**
+    * There is a message saying that the credentials were not correct.
+    * The user can try signing in again.
