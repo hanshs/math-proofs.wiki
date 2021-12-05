@@ -41,7 +41,7 @@ For this requirement, usability tests were conducted using 5 volunteers. The vol
 * **Notes**: Volunteer E had also never used LaTeX syntax before. They seemed to be more interested in the user interface and design, rather than the functionality itself. They pointed out, that the proof preview was a very nice touch. Volunteer E also made some remarks about design - for example, they pointed out that the size of the inputs should be dynamic, so it's still readable, when there's more text within. They also pointed to some inconsistencies with the color scheme and made some remarks about the layout. They wrote down the proof in short time (without using LaTeX) and spent most of the time on exploring different options (proof steps, statements and substeps).
 
 **Conclusion:**
-* The major issue seemed to be that the users didn't realize, that LaTeX syntax was an option.
+* The major issue seemed to be that the users didn't realize, that LaTeX syntax was an option (Task [#60](https://github.com/hanshs/math-proofs/issues/60) was created to address this issue)
 * While the creation confused some of the users, it also received compliments.
 * The design of proof creation could be improved (bigger text fields, more consistent color scheme)
 * The difference between proof steps and statements seemed to be confusing for some users. This might be due to the inexperience of the volunteers in the given field (as the application will be used by people who are deeply connected with the field of mathematics).
