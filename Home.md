@@ -27,3 +27,4 @@ This is a repository for the project "Environment for structured mathematical pr
 * [Final use cases](https://github.com/hanshs/math-proofs/wiki/Use-Cases/) with the corrected usage of 'the system enables'.
 * [Comparison with a similar software](https://github.com/hanshs/math-proofs/wiki/Comparison-with-Overleaf)
 * [Non-functional requirements verification](https://github.com/hanshs/math-proofs/wiki/Non-functional-requirements-verification)
+* [Internal acceptance tests](https://github.com/hanshs/math-proofs/wiki/Internal-acceptance-tests)
