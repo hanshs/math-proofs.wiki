@@ -9,4 +9,6 @@ The installation test revealed, that the readme file of the application was out 
 The code review was mostly positive, although some minor shortcomings were pointed out. After receiving the review, the code was reformatted and some legacy code was removed.
 
 ## Acceptance test
-Issues [#47](https://github.com/hanshs/math-proofs/issues/47) and [#48](https://github.com/hanshs/math-proofs/issues/48) were created to address the issues of displaying information about deleting a proof and being able to add empty steps to a proof.
+The review was analyzed and relevant issues were created. Issues [#47](https://github.com/hanshs/math-proofs/issues/47) and [#48](https://github.com/hanshs/math-proofs/issues/48) were created to address the issues of displaying information about deleting a proof and being able to add empty steps to a proof.
+
+Some of the other smaller comments were fixed (for example the issue with only the proof name being clickable in the proof list was fixed with the latest design changes).
