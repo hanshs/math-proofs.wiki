@@ -57,8 +57,8 @@ Use case ID: name          | UC-4: Write proofs in LaTeX
 **Trigger:**               | The proofs need to have a professional look and LaTeX is common for writing mathematical texts.
 **Precondition:**          | The poweruser is either creating a new proof or editing an existing one.
 **Postcondition:**         | The system displays the proof text with the compiled version of the written LaTeX code. 
-**Main scenario:**         | 1. The poweruser is logged in to the system and has started either editing an existing proof as described in [UC-3](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-3) (steps 1 - 3) or adding a new proof as described in [UC-2](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-2) (steps 1 - 4). <br>2. The poweruser types in the text to the needed step using LaTeX syntax.<br>3. The system enables the poweruser to save or discard the changes and see the compiled version of the text before saving it.<br>4. The poweruser checks the compiled version of the text.<br>5. The poweruser saves the changes.<br>6. The system saves the changes to the database and displays the proof for the user on their device's screen.
-**Alternative scenarios:** | 3a. If the poweruser has typed in the LaTeX syntax incorrectly, the system will display the compilation error for the poweruser.<br>5a. If the poweruser discards the changes, the system will not save the changes to the database and displays the proof for the poweruser on their device's screen.
+**Main scenario:**         | 1. The poweruser is logged in to the system and has started either editing an existing proof as described in [UC-3](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-3) (steps 1 - 3) or adding a new proof as described in [UC-2](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-2) (steps 1 - 4). <br>2. The poweruser types in the text to the needed step using LaTeX syntax.<br>3. The system displays the compiled version of the LaTeX syntax in the theorem preview section of the page.<br>4. The poweruser checks the compiled version of the text.<br>5. The poweruser saves the theorem.<br>6. The system saves the changes to the database and displays the proof for the user on their device's screen.
+**Alternative scenarios:** | 3a. If the poweruser has typed in the LaTeX syntax incorrectly, the system will display the input in the theorem previw part of the page as it is.<br>5a. If the poweruser discards the changes, the system will not save the changes to the database and displays the main page for poweruser on their device's screen.
 **Priority:**              | Must
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-4) |
 **Mockups:**                | [LaTeX before compiling](https://user-images.githubusercontent.com/56925759/136658992-d16af81a-6d05-4e6e-a673-555beef19956.png), [LaTeX after compiling](https://user-images.githubusercontent.com/56925759/136659008-216777dd-5f23-46e2-a968-d842bbaf5e4e.png)
@@ -113,7 +113,7 @@ Use case ID: name          | UC-7: Link together two steps in a proof
 <br>
 
 ## Use Case 8
-Use case ID: name          | UC-8: Link together two ssteps from two different proofs.
+Use case ID: name          | UC-8: Link together two steps from two different proofs.
 :--- | :---
 **Related requirements:**  | [FR-8](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_8), [FR-9](https://github.com/hanshs/math-proofs/wiki/Requirements/#fr_9)
 **Primary actor:**         | Poweruser
