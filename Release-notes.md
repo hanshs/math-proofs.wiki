@@ -84,6 +84,12 @@
 **When opening a theorem for viewing only clicking on the text opens the theorem**
 * Now, when on main page, clicking on whenever on the theorem element opens the theorem for viewing.
 
+## Known bugs
+
+**LaTeX expressions that need whitespaces are not rendered correctly**
+* In such cases there is a workaround which is to surround the symbol following the space with extra $-symbols. For example $\forall x$ -> $\forall$$x$.
+* An issue has been created for dealing with this: [#66](https://github.com/hanshs/math-proofs/issues/66).
+
 ## Functionality for future releases
 * Editing theorems [UC-3](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-3)
 * Referencing to a step in another theorem [UC-8](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-8)
