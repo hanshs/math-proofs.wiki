@@ -82,6 +82,14 @@
     * There is a message saying that the credentials were not correct.
     * The user can try signing in again.
 
+* **Initial system state/inputs**
+    * The user has a GitHub account.
+    * The user signs in to the system.
+    * The user signs out from the system.
+* **Expected system state/outputs**
+    * The user is signed out from the system.
+    * A button with the text 'Sign in' is present on the page.
+
 ## Acceptance test case 4 
 **Test case ID:** TC-4
 
