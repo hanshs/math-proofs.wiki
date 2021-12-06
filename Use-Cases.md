@@ -62,6 +62,7 @@ Use case ID: name          | UC-4: Write proofs in LaTeX
 **Priority:**              | Must
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-4) |
 **Mockups:**                | [LaTeX before compiling](https://user-images.githubusercontent.com/56925759/136658992-d16af81a-6d05-4e6e-a673-555beef19956.png), [LaTeX after compiling](https://user-images.githubusercontent.com/56925759/136659008-216777dd-5f23-46e2-a968-d842bbaf5e4e.png)
+**Acceptance test case:**   | [TC-4](https://github.com/hanshs/math-proofs/wiki/Acceptance-test-cases#acceptance-test-case-4)
 <br>
 
 ## Use Case 5
@@ -110,6 +111,7 @@ Use case ID: name          | UC-7: Link together two steps in a proof
 **Priority:**              | Must
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aopen+is%3Aissue+label%3AUC-7) |
 **Mockups:**               | [Choosing ssteps](https://user-images.githubusercontent.com/56925759/136695401-ac2fb4db-524a-4eae-b17a-29a9d0e2d3ce.png), [after linking](https://user-images.githubusercontent.com/56925759/136696135-8d05c3c0-54ae-4926-88ef-2d246ab443c8.png)
+**Acceptance test case:**   | [TC-5](https://github.com/hanshs/math-proofs/wiki/Acceptance-test-cases#acceptance-test-case-5)
 <br>
 
 ## Use Case 8
@@ -222,4 +224,5 @@ Use case ID: name          | UC-14: Sign in
 **Priority:**              | Must
 [**Related tasks**](https://github.com/hanshs/math-proofs/issues?q=is%3Aissue+is%3Aopen+label%3AUC-14) |
 **Mockups:**                | [Main page before sign in](https://user-images.githubusercontent.com/56925759/140760763-424d873a-441c-4c94-bc66-7dfc195f4efc.png), [account confirmation](https://user-images.githubusercontent.com/56925759/140760758-4314235f-78a7-47ae-8550-4f00452d97ff.png), [main page after sign in](https://user-images.githubusercontent.com/56925759/140760825-38a5070a-b46c-4d2f-b118-59bb71a0d2f2.png)
+**Acceptance test case:**   | [TC-3](https://github.com/hanshs/math-proofs/wiki/Acceptance-test-cases#acceptance-test-case-3)
 <br>
