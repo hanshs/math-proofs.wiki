@@ -45,3 +45,46 @@
 
 **Theorem preview when creating a new proof**
 * The preview of the theorem will be displayed below the section of theorem creation.
+
+
+# 4th iteration:
+[Deployment](https://math-proofs.vercel.app/)
+
+## New functionality
+**Referencing from one step to another step or a subproof within a single theorem**
+* When creating a theorem it is possible to reference from one step to another step or subproof. This can be done as follows:
+    * Add a step you want to reference to. It gets automatically an order_nr before it.
+    * Add a step or a subproof you want to reference from. In the statement field use ##order_nr## for referencing to the needed step.
+
+**Searching theorems**
+* On the main page of the application there is a search field. Entering a search phrase goes through all the claims and steps and filters out the theorems that have a match.
+
+**Support for using LaTeX in theorems**
+* When creating a theorem use:
+    * for inline LaTeX - $ on both sides of the expression, for example: $\lambda$
+    * for block LaTeX - $$ on both sides of the expression, for example: $$x^2=3y$$
+* Using spaces inside the LaTeX expressions does not work since the input will be split on spaces to find possible references to other steps.
+
+
+## Improvements and bug fixes
+
+**Navigating to main page from theorem creation or viewing pages**
+* When creating or viewing a theorem there is a new button with a left arrow. Clicking on it directs you back to the main page. 
+* If you were on the theorem creation page, the changes made there will not be saved.
+
+**A hint was added to the theorem creation page how to write expressions using LaTeX**
+
+**Theorem creation only for authenticated users**
+* During iteration 4 it was discovered that when a user is not signed in and navigates directly to https://math-proofs.vercel.app/create they can create a theorem and save it to the database.
+* This issue has now been fixed and an unauthenticated user is asked to sign in when visiting https://math-proofs.vercel.app/create.
+
+**Creating a theorem with empty steps**
+* When trying to create a theorem with an empty step, the system asks to fill them in or delete them and will not let save the theorem.
+
+**When opening a theorem for viewing only clicking on the text opens the theorem**
+* Now, when on main page, clicking on whenever on the theorem element opens the theorem for viewing.
+
+## Functionality for future releases
+* Editing theorems [UC-3](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-3)
+* Referencing to a step in another theorem [UC-8](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-8)
+* Comment management [UC-9](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-9), [UC-10](https://github.com/hanshs/math-proofs/wiki/Use-Cases#use-case-10)
