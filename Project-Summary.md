@@ -13,8 +13,8 @@ Here's a description of how we felt about the project in the retrospect.
 
 ### Development cycle
 * The requirements and user stories were defined well and at an early stage, so throughout the cycle it was easy to set goals for iterations and understand what is the expected result.
-* The tools chosen did suit our purposes well and simplified the coding process. For example, using the Tailwind CSS framework made the styling and design much simpler for us, as none of us are professional designers.
-* Continuous integration and continuous deployment went well - using the cloud platform for serverless deployment called Vercel, we could have a demo app running after each major change.
+* The tools chosen did suit our purposes well and simplified the coding process. For example, using the Tailwind CSS framework made the styling and design much simpler for us, as none of us are professional designers. Using Typescript and Prisma for defining the database schema, gave us a fully typed API for database interactions and warned us about possible type errors and prevented many bugs from happening.
+* Continuous integration and continuous deployment went well - using Github Actions and the cloud platform for serverless deployment called Vercel, we could have a preview deployment running for each pull request.
 
 ## What could have been done differently?
 ### Team and collaboration
@@ -30,8 +30,8 @@ Here's a description of how we felt about the project in the retrospect.
 * We could have used some previous experience in web design. We were struggling with making an intuitive and aesthetic GUI.
 
 ## What did we learn?
-* For most of us the tools used were new, so we learned to use new tools and frameworks such as Next.js, Prisma, Tailwind etc.
-* We learnt about continuous integration and continuous deployment using Vercel as our deployment platform.
+* For most of us the tools used were new, so we learned to use new tools and frameworks such as Typescript, Next.js, Prisma, Tailwind etc.
+* We learnt about continuous integration and continuous deployment throught Github Actions using Vercel as our deployment platform.
 * We got better at agile methods - developing and deploying in iterations, continuous testing and delivery.
 * We also learnt about time management and load distribution - making reasonable tasks for team members, splitting tasks among ourselves and being on time with our deliverables.
 
